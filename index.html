@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#11141e"><meta name="description" content="Offline መልክእ memorization — guided word-by-word practice, complete recitation sessions, ordering and review."><title>መልክእ — Memory Garden</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="application-name" content="መልክእ Memory Garden"><style>:root{color-scheme:dark;--bg:#0c1018;--sidebar:#10141f;--surface:#171c29;--surface2:#1d2330;--surface3:#262c3c;--outline:#303747;--ink:#f6f3ed;--muted:#a4a7b4;--light:#d7d4d0;--gold:#edd19b;--gold-2:#c79e65;--burgundy:#795464;--green:#6fd2af;--orange:#dfb476;--red:#e69892;--blue:#a1b5ee;--radius:20px;--shadow:0 18px 46px #00000038}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#11141e"><meta name="description" content="Offline መልክእ memorization — guided word-by-word practice, complete recitation sessions, ordering and review."><title>መልክእ — Memory Garden</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png"><link rel="apple-touch-icon" href="./icons/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="application-version" content="4.8"><meta name="application-name" content="መልክእ Memory Garden"><style>:root{color-scheme:dark;--bg:#0c1018;--sidebar:#10141f;--surface:#171c29;--surface2:#1d2330;--surface3:#262c3c;--outline:#303747;--ink:#f6f3ed;--muted:#a4a7b4;--light:#d7d4d0;--gold:#edd19b;--gold-2:#c79e65;--burgundy:#795464;--green:#6fd2af;--orange:#dfb476;--red:#e69892;--blue:#a1b5ee;--radius:20px;--shadow:0 18px 46px #00000038}
 *{box-sizing:border-box}html,body{min-height:100%;margin:0}body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.48;overscroll-behavior-y:none}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.35;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.tile:focus-visible{outline:2px solid var(--gold);outline-offset:3px}a{color:var(--gold)}.geez{font-family:"Noto Sans Ethiopic","Abyssinica SIL",Nyala,"Ethiopia Jiret",system-ui,sans-serif;line-height:1.68}.small{font-size:12px}.tiny{font-size:11px}.muted{color:var(--muted)}.gold{color:var(--gold)}.positive{color:var(--green)}.red{color:var(--red)}.nowrap{white-space:nowrap}.hide{display:none!important}.svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle}.svg.lg{width:25px;height:25px}.svg.sm{width:15px;height:15px}
 #app{min-height:100dvh;display:flex}.sidebar{width:240px;background:var(--sidebar);border-right:1px solid #252c3b;min-height:100dvh;display:flex;flex-direction:column;padding:26px 15px 22px;position:sticky;top:0;height:100dvh;flex-shrink:0}.brand{display:flex;align-items:center;gap:12px;padding:5px 12px 31px}.brand-mark{width:39px;height:43px;display:grid;place-items:center;flex-shrink:0;color:var(--gold);background:#292337;border:1px solid #856c65;border-radius:13px;font:25px Georgia,serif;box-shadow:inset 0 0 0 3px #171823}.brand-name{font-size:19px;font-weight:760;letter-spacing:-.055em;line-height:1.2}.brand-sub{font-size:9px;letter-spacing:.2em;color:var(--gold-2);text-transform:uppercase;font-weight:800;margin-top:5px}.nav-label{font-size:10px;text-transform:uppercase;letter-spacing:.16em;margin:0 0 11px 14px;color:#798090;font-weight:750}.navbtn{border:0;color:#aeb1bf;display:flex;align-items:center;text-align:left;gap:13px;width:100%;border-radius:12px;background:transparent;padding:12px 15px;font-size:13px;font-weight:600;margin-bottom:5px;transition:background .16s,color .16s}.navbtn:hover{background:#222637;color:#fff}.navbtn.active{background:#2b2938;color:var(--gold);box-shadow:inset 3px 0 var(--gold-2)}.navbtn .badge-count{margin-left:auto;color:var(--gold);background:#44352f;padding:1px 7px;border-radius:20px;font-size:10px}.side-bottom{margin-top:auto;padding:14px 10px 0}.side-note{padding:15px;border:1px solid #383343;background:linear-gradient(140deg,#2a2231,#1b1c2b);border-radius:15px}.side-note .side-caption{font-size:11px;color:var(--gold);font-weight:700}.side-note strong{display:block;font-size:21px;margin:6px 0 4px}.side-note p{font-size:11px;color:#b4aaba;margin:0}.side-foot{font-size:10px;color:#73798a;text-align:center;margin-top:18px}
 .main{min-width:0;flex:1;overflow:hidden}.topbar{height:80px;border-bottom:1px solid #222a38;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 clamp(18px,3vw,44px);background:#101520e0;position:sticky;top:0;z-index:8;backdrop-filter:blur(16px)}.top-left{display:flex;flex-direction:column;gap:2px;min-width:0}.top-kicker{font-size:10px;font-weight:760;color:var(--gold-2);text-transform:uppercase;letter-spacing:.17em}.top-title{font-size:16px;font-weight:730;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top-actions{display:flex;gap:9px;align-items:center;min-width:0}.collection-select{background:#1d2331;color:var(--ink);border:1px solid #393d4a;border-radius:10px;padding:10px 13px;max-width:220px;font-size:12px;text-overflow:ellipsis}.top-clock{background:#202535;border:1px solid #303749;color:var(--gold);font-size:12px;padding:9px 12px;border-radius:10px}.page{max-width:1290px;margin:auto;padding:clamp(20px,3vw,38px) clamp(17px,3vw,44px) 40px;display:flex;flex-direction:column;gap:21px}.page-head{display:flex;justify-content:space-between;align-items:end;gap:15px}.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.19em;font-weight:800;color:var(--gold-2)}h1,h2,h3,h4,p{margin-top:0}h1{font-size:clamp(24px,3vw,34px);line-height:1.22;margin:8px 0 5px;letter-spacing:-.05em;font-weight:750}h2{font-size:20px;letter-spacing:-.025em;margin:0}h3{font-size:15px;margin:0}p{color:var(--muted);font-size:13px;margin-bottom:0}.subheading{color:var(--muted);font-size:13px}.row{display:flex;align-items:center;gap:10px}.between{justify-content:space-between}.wrap{flex-wrap:wrap}.grow{flex:1;min-width:0}.right{text-align:right}.center{text-align:center}.label{font-size:11px;color:var(--muted);font-weight:700}.card{border:1px solid var(--outline);background:var(--surface);border-radius:var(--radius);padding:22px;min-width:0}.card.soft{background:#1b202d}.btn{border:1px solid #464452;background:#2a2c3a;color:var(--ink);border-radius:10px;padding:10px 14px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:12px;font-weight:680;min-height:40px;line-height:1.1;white-space:nowrap;transition:background .17s,transform .17s}.btn:hover{background:#393847}.btn:active{transform:translateY(1px)}.btn.primary{background:var(--gold);border-color:var(--gold);color:#2a2320;font-weight:800}.btn.primary:hover{background:#f7daa6}.btn.outline{background:transparent;border-color:#555263;color:#e7d5b8}.btn.ghost{background:transparent;border-color:transparent;color:var(--muted)}.btn.ghost:hover{background:#262a38;color:var(--ink)}.btn.danger{color:var(--red);border-color:#734a4c;background:#38252c}.btn.iconbtn{min-width:38px;padding:9px}.btn.smallbtn{min-height:31px;padding:7px 10px;font-size:11px}.btn.fullbtn{width:100%}.field{background:#111620;border:1px solid #383f4c;color:var(--ink);padding:11px 13px;border-radius:11px;max-width:100%;font-size:13px;outline:0}.field:focus{border-color:var(--gold-2)}textarea.field{width:100%;resize:vertical;line-height:1.65}.field::placeholder{color:#687181}.field-label{display:block;color:#d0c7c7;font-size:11px;font-weight:750;margin:12px 0 6px}.segmented{display:inline-flex;gap:4px;padding:4px;background:#101620;border:1px solid #333b48;border-radius:11px;max-width:100%;overflow:auto}.segmented button{background:transparent;border:0;border-radius:8px;padding:8px 12px;color:#a6afbc;font-size:11px;white-space:nowrap;font-weight:680}.segmented button.active{background:#3a3442;color:var(--gold)}.pill{font-size:10px;border:1px solid #494252;padding:5px 9px;border-radius:20px;color:var(--muted);display:inline-flex;align-items:center;gap:5px}.pill.olive{color:var(--green);border-color:#31564c;background:#1b2b2e}.pill.goldpill{color:var(--gold);border-color:#69573e;background:#332b27}.separator{height:1px;background:var(--outline);margin:16px 0}.big-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.duo{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -177,7 +177,269 @@ body:has(.reader-overlay){overflow:hidden!important}
 .flashcard-hint{font:600 11px/1.5 system-ui,sans-serif;color:#c4b5a8}
 .flashcard-missing{font:500 13px/1.7 system-ui,sans-serif;color:#e0b98c}
 @media(max-width:720px){.opening-flashcard{min-height:250px;max-height:43vh;padding:21px 15px;gap:14px}.opening-flashcard.is-flipped .flashcard-content{font-size:17px;line-height:1.9}}
-</style></head><body><div id="app"></div><div id="modal-root"></div><div id="toast" role="status" aria-live="polite"></div><script>'use strict';
+/* v4.8 • Garden, guides and daily challenges. */
+.garden-pixel,.garden-landscape{image-rendering:pixelated;flex-shrink:0;display:block;user-select:none;pointer-events:none}
+.garden-pixel{object-fit:contain}
+.garden-hero{isolation:isolate;background:linear-gradient(138deg,#38283f 0%,#272138 54%,#211f39);border-color:#61465e;box-shadow:0 10px 25px #03051235;padding:clamp(27px,2.75vw,38px);min-height:266px;display:flex;flex-direction:column;justify-content:center}
+.garden-hero:after{content:none}
+.garden-scene{position:absolute;z-index:-1;inset:0;pointer-events:none;overflow:hidden;mask-image:linear-gradient(to right,transparent 2%,#0002 25%,#000 60%);-webkit-mask-image:linear-gradient(to right,transparent 2%,#0002 25%,#000 60%)}
+.garden-landscape{height:100%;width:auto;position:absolute;right:0;bottom:0;mask-image:linear-gradient(to right,transparent 0%,#000 36%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 36%)}
+.garden-hero h1{font-size:clamp(29px,2.7vw,40px);line-height:1.25;letter-spacing:-.041em;margin:20px 0 0;text-shadow:0 2px 15px #1c142a85;max-width:max-content}
+.garden-hero h1 .geez{font-size:.85em;display:inline-block;line-height:1.25;letter-spacing:.005em;color:var(--gold);margin-top:6px}
+.garden-hero .hero-row{gap:11px;margin-top:26px;justify-content:flex-start;align-items:center}
+.garden-hero .btn{min-height:44px;padding:11px 17px;font-size:13px;font-weight:750}
+.garden-hero .btn.primary{color:#2a2027;background:linear-gradient(180deg,#f9dca4,#eaca8e);border:1px solid #ffe0a8;box-shadow:0 3px 0 #805244,0 4px 14px #1b101e40}
+.garden-hero .btn.primary:hover{filter:brightness(1.06)}
+.garden-hero .btn.primary:active{transform:translateY(2px);box-shadow:0 1px 0 #805244}
+.garden-hero .guide-button{background:#251f34cc;color:#f8eacf;border-color:#96819699;padding:6px 13px 6px 9px;gap:6px}
+.garden-hero .guide-button:hover{background:#43314c;border-color:var(--gold)}
+.guide-button img{width:28px;height:28px}
+.hero-short,.hero-mini{display:none}
+.garden-level,.level-title,.flower-count,.guide-status{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:700;color:var(--gold);font-variant-numeric:tabular-nums}
+.garden-level{gap:12px;align-self:flex-start}
+.level-title{text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.09em;gap:6px}
+.level-title img{width:20px;height:20px}
+.xp-count{font-size:11px;letter-spacing:.025em;color:#f2dec3;white-space:nowrap}
+.xp-meter{position:relative;display:block;height:8px;width:clamp(78px,8.5vw,126px);background:#65526c;border-radius:3px;overflow:hidden;box-shadow:0 0 0 2px #271d35}
+.xp-meter i{display:block;background:linear-gradient(#ffe199,#f1b656);height:100%}
+.xp-meter:after{position:absolute;inset:0;content:'';background:repeating-linear-gradient(to right,transparent 0,transparent calc(10% - 2px),#2c2136 calc(10% - 2px),#2c2136 10%)}
+.daily-quests{padding:20px 22px 21px;background:linear-gradient(110deg,#1d1f30 0%,#191d2c 75%);border-color:#3f374b}
+.daily-quests .section-title{margin-bottom:14px}
+.flower-count{color:#e9d2ae;font-size:12px;white-space:nowrap;gap:6px}
+.flower-count img,.guide-status img{width:21px;height:21px}
+.flower-count.all-bloomed,.quest.earned .svg,.quest.earned .quest-numbers{color:var(--green)}
+.quest-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.quest,.guide-option{display:flex;align-items:center;gap:12px;border:1px solid #3c3e51;min-width:0;color:var(--ink);background:#242638;border-radius:13px;text-align:left;padding:14px;transition:border-color .14s,background .14s}
+.quest:hover,.guide-option:hover{border-color:#a18470;background:#302c3f}
+.quest.earned{background:#1d3035;border-color:#335350}
+.quest>.garden-pixel{width:42px;height:42px}
+.quest-content{display:flex;flex:1;flex-direction:column;min-width:0;gap:8px}
+.quest strong{font-size:13px;letter-spacing:-.012em;line-height:1.35;font-weight:680}
+.quest-numbers{display:flex;gap:10px;align-items:center;color:#c2bacb;font-variant-numeric:tabular-nums;font-size:11px;white-space:nowrap;line-height:1.2}
+.quest-steps{display:flex;gap:3px;flex:1;max-width:128px}
+.quest-steps i{height:5px;background:#46475d;border-radius:2px;flex:1}
+.quest-steps .filled{background:var(--gold)}
+.earned .quest-steps .filled{background:var(--green)}
+.quest .svg{color:#c7af90}
+.garden-stats .stat{padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:13px;row-gap:13px}
+.garden-stats .stat-icon{width:42px;height:42px;margin:0;background:#263235;border:1px solid #334441;border-radius:12px}
+.garden-stats .stat:nth-child(2) .stat-icon{background:#302a42;border-color:#423857}
+.garden-stats .stat:nth-child(3) .stat-icon{background:#392932;border-color:#493039}
+.garden-stats .stat:nth-child(4) .stat-icon{background:#353032;border-color:#48413d}
+.garden-stats .stat-icon .garden-pixel{width:27px;height:27px}
+.garden-stats .stat b{font-size:25px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.garden-stats .stat .small{font-weight:600;letter-spacing:0;font-size:12px}
+.garden-stats .stat p{margin-top:2px;color:#c7c4d2}
+.stat-detail{grid-column:1/-1;color:var(--muted);font-size:11px}
+.stat-detail .progress-rail{height:6px;margin:6px 0}
+.guide-status{gap:6px;margin:15px 0}
+.guide-choices{display:grid;gap:10px}
+.guide-option{padding:15px;gap:15px}
+.guide-option strong{font-size:15px;display:inline-block;margin-right:5px}
+.guide-option small{font-size:11px;color:var(--gold);display:inline-block}
+.guide-option[aria-pressed="true"]{background:#332b3f;border-color:#b8946a;color:var(--gold)}
+.guide-option>.garden-pixel{width:52px;height:52px}
+.guide-tip{font-size:12px;color:#c4bfcc;display:block;margin-top:4px}
+.modal.guide-dialog{width:min(510px,100%)}
+.modal .guide-note{margin:15px 0 0;font-size:11px}
+.modal.guide-dialog .modal-actions:empty{display:none}
+#toast.with-guide{display:flex;align-items:center;gap:10px;background:#2a2439;color:#ffebc7;border:1px solid #a98668;padding:10px 16px 10px 12px;width:max-content;line-height:1.5}
+#toast.with-guide .garden-pixel{width:30px;height:30px}
+.sidebar{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#41384a transparent}
+.brand-mark .garden-pixel{width:26px;height:26px}
+.side-note .progress-rail{margin-bottom:10px}
+.side-note .side-caption{letter-spacing:.06em}
+.side-note .row{gap:6px}
+.side-note .row .garden-pixel{width:32px;height:32px}
+.side-note strong{font-variant-numeric:tabular-nums}
+.side-foot{color:#9695a8}
+.card-help .garden-pixel{display:inline-block;width:22px;height:22px;vertical-align:middle;margin:-3px 3px 0 0}
+[data-a="study-prev"] .svg,[data-a="reader-prev"] .svg,[data-a="full-prev"] .svg,[data-a="complete-prev"] .svg{transform:rotate(180deg)}
+@media(min-width:1081px) and (max-width:1280px){
+ .quest{padding:12px 10px;gap:8px}
+ .quest>.garden-pixel{width:35px;height:35px}
+ .quest strong{font-size:12px}
+ .garden-stats .stat{padding:15px;column-gap:10px}
+ .garden-stats .stat-icon{width:36px;height:36px}
+ .garden-stats .stat p{font-size:11px}
+}
+@media(max-width:1080px){
+ .garden-stats .stat{padding:14px 17px}
+ .garden-hero{min-height:244px}
+ .garden-hero h1{font-size:clamp(25px,3.15vw,32px)}
+ .garden-hero .btn{font-size:12px}
+ .garden-scene{mask-image:linear-gradient(to right,transparent 5%,#0003 30%,#000 68%);-webkit-mask-image:linear-gradient(to right,transparent 5%,#0003 30%,#000 68%)}
+ .quest-list{gap:8px}
+ .quest{padding:12px 10px;gap:8px}
+ .quest>.garden-pixel{width:36px;height:36px}
+ .quest strong{font-size:12px}
+ .quest .svg{width:14px}
+}
+@media(min-width:721px) and (max-width:930px){
+ .garden-hero{padding:23px;min-height:227px}
+ .garden-hero .hero-row{margin-top:24px}
+ .garden-hero .btn{min-height:40px;padding:9px 12px}
+ .garden-hero .guide-button{padding:5px 10px 5px 6px}
+ .garden-hero .hero-continue{display:none}
+ .garden-hero .hero-short{display:inline}
+ .garden-hero h1{font-size:clamp(22px,3vw,28px)}
+ .garden-scene{mask-image:linear-gradient(to right,transparent 10%,#0003 38%,#000 68%);-webkit-mask-image:linear-gradient(to right,transparent 10%,#0003 38%,#000 68%)}
+ .garden-level{gap:9px}
+ .xp-meter{width:62px}
+}
+@media(max-width:930px){
+ .daily-quests{padding:17px 20px 7px}
+ .daily-quests .section-title{margin-bottom:5px}
+ .quest-list{grid-template-columns:1fr;gap:0}
+ .quest{gap:13px;border:none;background:transparent;border-radius:0;padding:12px 0}
+ .quest+.quest{border-top:1px solid #353648}
+ .quest.earned{background:transparent}
+ .quest:hover{background:#302c3f55}
+ .quest-content{flex-direction:row;align-items:center;justify-content:space-between;gap:10px}
+ .quest strong{font-size:13px}
+ .quest-numbers{gap:10px;font-weight:650}
+ .quest-steps{min-width:70px}
+ .garden-stats .stat{column-gap:10px}
+}
+@media(max-width:720px){
+ .topbar .top-left{display:none}
+ .topbar .mobile-brand{min-width:0;flex-shrink:0;gap:9px}
+ .mobile-brand .brand-name{font-size:16px}
+ .mobile-brand .brand-sub{font-size:8px;letter-spacing:.14em;margin-top:3px}
+ .mobile-brand .brand-mark .garden-pixel{width:22px;height:22px}
+ .collection-select{min-width:0;min-height:36px;font-size:12px;max-width:min(40vw,200px);padding:6px 9px}
+ .top-actions{max-width:48%;flex-shrink:1}
+ .garden-hero{padding:21px;min-height:230px}
+ .garden-hero .hero-row{margin-top:23px;gap:8px}
+ .garden-hero .btn{padding:10px 12px;min-height:42px}
+ .garden-hero .guide-button{padding:6px 9px 6px 6px}
+ .garden-hero h1{font-size:24px}
+ .garden-hero .hero-continue{display:none}
+ .garden-hero .hero-short{display:inline}
+ .garden-level{gap:8px}
+ .xp-meter{width:68px}
+ .daily-quests{padding:17px 17px 6px}
+ .daily-quests h2{font-size:18px}
+ .quest{gap:11px}
+ .quest-steps{min-width:45px}
+ .quest strong{font-size:12px}
+ .garden-stats{gap:11px}
+ .garden-stats .stat{padding:13px;column-gap:10px;row-gap:9px;border-radius:15px}
+ .garden-stats .stat-icon{width:36px;height:36px;border-radius:10px}
+ .garden-stats .stat-icon .garden-pixel{width:25px;height:25px}
+ .garden-stats .stat b{font-size:21px}
+ .garden-stats .stat .small,.garden-stats .stat p{font-size:11px}
+ .garden-stats .stat p{line-height:1.35}
+ .stat-detail{font-size:10px}
+ .stat-detail .progress-rail{height:5px;margin:5px 0}
+ .bottom-nav button.active{background:#372e4077;border-radius:11px}
+ #toast{bottom:calc(82px + env(safe-area-inset-bottom))}
+ .guide-option{gap:10px;padding:12px}
+ .guide-option>.garden-pixel{width:41px;height:41px}
+ .guide-option small{display:block}
+ .guide-status{font-size:11px;gap:4px}
+ .guide-status img{width:18px;height:18px}
+ .guide-option strong{font-size:14px}
+}
+@media(max-width:550px){
+ .garden-hero{padding:18px 18px 17px;justify-content:flex-start;min-height:clamp(279px,77vw,340px);border-radius:20px}
+ .garden-scene{mask-image:none;-webkit-mask-image:none}
+ .garden-landscape{height:clamp(175px,54vw,244px);mask-image:linear-gradient(to bottom,transparent 0%,#000 20%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 20%)}
+ .garden-hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#140e2670,transparent 23%),linear-gradient(140deg,#261d37ab 10%,transparent 60%);pointer-events:none}
+ .garden-hero h1{font-size:clamp(22px,6.4vw,30px);margin:15px 0 0;line-height:1.22}
+ .garden-hero h1 .geez{margin-top:2px;font-size:.82em}
+ .garden-hero .hero-row{position:static;margin-top:auto;padding-top:15px}
+ .garden-hero .guide-button{position:absolute;right:13px;top:12px;min-height:36px;font-size:11px;gap:3px;padding:4px 9px 4px 5px;border-radius:10px}
+ .guide-button img{width:24px;height:24px}
+ .garden-level{height:24px;gap:7px;max-width:calc(100% - 92px);white-space:nowrap}
+ .level-title{font-size:10px;gap:4px;letter-spacing:.055em}
+ .level-title img{width:17px;height:17px}
+ .xp-count{font-size:10px;letter-spacing:0}
+ .xp-meter{width:clamp(41px,16vw,80px);height:6px}
+ .garden-hero .btn.primary{padding:10px 13px;min-height:40px}
+ .quest-steps{display:none}
+ .daily-quests .section-title{gap:8px}
+ .flower-count{font-size:11px;gap:4px}
+ .quest{padding:9px 0;gap:9px}
+ .quest .quest-numbers{min-width:28px;justify-content:end}
+ .quest>.garden-pixel{height:35px;width:35px}
+ .garden-stats .stat{column-gap:9px}
+ .garden-stats .stat p{font-size:clamp(10px,2.7vw,12px)}
+ .garden-stats .stat p,.garden-stats .stat b{overflow-wrap:anywhere}
+ .garden-stats .stat b{white-space:normal}
+}
+@media(max-width:370px){
+ .garden-hero{padding-inline:14px}
+ .garden-hero .hero-mini{display:inline}
+ .garden-hero .hero-short{display:none}
+ .garden-hero .guide-button{right:11px;padding-inline:4px 7px}
+ .garden-level{gap:5px}
+ .xp-meter{width:38px}
+ .garden-stats .stat{padding:11px 9px;column-gap:6px}
+ .garden-stats .stat-icon{width:30px;height:32px}
+ .garden-stats .stat .small{font-size:10px}
+ .daily-quests{padding:14px 12px 6px}
+ .daily-quests h2{font-size:16px}
+ .quest{gap:6px}
+ .quest>.garden-pixel{width:30px;height:30px}
+ .quest strong{font-size:11px}
+ .quest-content{gap:5px}
+ .quest-numbers{font-size:10px}
+ .guide-option{padding:10px;gap:8px}
+ .guide-option>.garden-pixel{width:32px;height:32px}
+ .guide-status{font-size:10px}
+ .topbar{gap:8px;padding-inline:14px}
+}
+/* Import and daily reminder controls use the existing card and dialog styles. */
+#app .import-empty .btn{margin-top:12px}
+#app .import-empty .btn.primary .svg{color:inherit}
+.import-empty .row{justify-content:center}
+.import-row .geez,.scan-source,.import-empty{overflow-wrap:anywhere}
+.modal.scan-dialog,.modal.settings-dialog{width:min(520px,100%)}
+.modal.scan-dialog .field{display:block;width:100%;margin-top:5px}
+.scan-source,.scan-status{background:#141a27;border:1px solid var(--outline);border-radius:13px;padding:13px 15px;margin:15px 0;font-size:13px}
+.scan-source{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.scan-source img{width:55px;height:65px;object-fit:contain;background:#292635;border-radius:6px}
+.scan-source p,.scan-status p{margin:4px 0 0}
+.scan-status progress{display:block;margin:13px 0;width:100%;height:9px;accent-color:var(--gold)}
+.scan-picker{margin:15px 0}
+.scan-range label,.goal-fields label{flex:1;min-width:0}
+.scan-range .field,.goal-fields .field{margin-top:5px;width:100%;display:block}
+.scan-dialog .scan-help,.settings-dialog .reminder-detail{margin:9px 0 14px}
+.scan-review{margin:14px 0 9px}
+.import-format{align-items:flex-end;margin-top:11px}
+.import-format .grow{flex-basis:190px}
+.import-file-buttons{display:flex;gap:6px;flex-wrap:wrap}
+.import-file-buttons .btn{padding:9px 10px}
+.reminder-enable{font-size:14px;font-weight:700}
+.reminder-os{font-size:12px;color:var(--light);margin-bottom:15px}
+.settings-dialog input[type="checkbox"]{accent-color:var(--gold);width:18px;height:18px;flex-shrink:0;margin:0}
+.reminder-calendar p{color:#dbccc0;margin:5px 0 12px}
+#reminder-banner:not([hidden]){position:fixed;z-index:22;top:calc(env(safe-area-inset-top) + 10px);left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;background:#2b2539;border:1px solid #a98668;border-radius:16px;color:#ffebc7;font-size:13px;font-weight:650;padding:10px 10px 10px 14px;width:min(405px,calc(100% - 20px));box-shadow:var(--shadow)}
+#reminder-banner .iconbtn{min-width:32px;padding:5px}
+#reminder-banner .garden-pixel{width:36px;height:36px}
+@media(max-width:550px){
+ .modal-bg{padding:11px}
+ .modal .field{font-size:16px}
+ .modal .field-label{font-size:12px}
+ .goal-fields{align-items:end}
+ .scan-picker .btn,.import-file-buttons .btn{flex-grow:1;font-size:11px}
+ .modal .scan-picker{gap:7px}
+ .settings-dialog .field[type=time]{padding:8px;max-width:46%}
+ .settings-dialog .reminder-calendar .btn{white-space:normal;text-align:left}
+ .import-empty{padding:18px 13px}
+ .import-empty .row{gap:0 10px}
+ .import-empty .row .btn{flex:1 1 auto}
+ .import-format .field{width:100%}
+ .import-file-buttons{width:100%}
+ .modal .row .field,.modal .row .grow{min-width:0}
+ .modal .row .pill{flex-shrink:1}
+ .scan-dialog .scan-picker .btn{padding-inline:9px}
+ .modal .import-preview{max-height:48dvh}
+ .modal .modal-actions{flex-wrap:wrap}
+ .modal .modal-actions .btn{white-space:normal}
+}
+</style></head><body><div id="app"></div><div id="modal-root"></div><aside id="reminder-banner" role="status" hidden></aside><div id="toast" role="status" aria-live="polite"></div><script>'use strict';
 const STARTER = [
   'ለዝክረ ስምኪ','ለሥዕርተ ርእስኪ','ለርእስኪ','ለገስኪ','ለቀራንብትኪ',
   'ለአዕይንትኪ','ለአዕዛንኪ','ለመላትሕኪ','ለአዕናፍኪ','ለከናፍርኪ',
@@ -279,6 +541,9 @@ const isoLocal=(d=new Date())=>{const z=new Date(d.getTime()-d.getTimezoneOffset
 const addDays=(days)=>Date.now()+days*86400000;
 const ICON={home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>',book:'<path d="M3 5.5c3-2 6-2 9 0 3-2 6-2 9 0V20c-3-2-6-2-9 0-3-2-6-2-9 0zM12 5.5V20"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',brain:'<path d="M12 19a4 4 0 0 1-7-2 4 4 0 0 1-1-7 4 4 0 0 1 7-5c.5-1 1-1 1-1v16m0-1a4 4 0 0 0 7-2 4 4 0 0 0 1-7 4 4 0 0 0-7-5"/><path d="M9 9c-2 0-3 2-3 3m12 0c-1-1-3-1-4 0M9 16c-1-1-2-1-3-1"/>',music:'<path d="M9 18V5l12-2v13M9 8l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/>',library:'<path d="M4 4v16M9 4v16M14 5l4-1 3 16-4 1zM3 21h19"/>',more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',check:'<path d="m4 12 5 5L20 6"/>',arrow:'<path d="M4 12h16m-7-7 7 7-7 7"/>',upload:'<path d="M12 16V3m-5 5 5-5 5 5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/>',download:'<path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/>',mic:'<rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5m-4 0h8"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v5m10-5v5M3 10h18"/>',sparkles:'<path d="m12 2 1.8 7.2L21 11l-7.2 1.8L12 20l-1.8-7.2L3 11l7.2-1.8zM20 19l.5 1.5L22 21l-1.5.5L20 23l-.5-1.5L18 21l1.5-.5z"/>',chev:'<path d="m9 18 6-6-6-6"/>',play:'<path d="m7 4 13 8-13 8z"/>',pause:'<path d="M7 4v16M17 4v16"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',hide:'<path d="M3 3 21 21M10 5c6-1 11 7 11 7a17 17 0 0 1-4 4M6 6a21 21 0 0 0-4 6s4 7 10 7c1 0 2-.2 3-.6"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/>',close:'<path d="M5 5 19 19M19 5 5 19"/>',plus:'<path d="M12 4v16M4 12h16"/>',edit:'<path d="m4 20 5-.6 11-11-4-4-11 11zM13 7l4 4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/>',repeat:'<path d="M4 7h15l-3-3m3 3-3 3M20 17H5l3-3m-3 3 3 3"/>',layers:'<path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/>',trash:'<path d="M4 7h16M9 4h6M6 7l1 14h10l1-14M10 10v8m4-8v8"/>',stop:'<rect x="5" y="5" width="14" height="14" rx="2"/>',help:'<circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 5 2c-2 1-2 2-2 4m0 3h.01"/>',skip:'<path d="m4 5 9 7-9 7zM17 5v14"/>',shuffle:'<path d="M4 7h3c5 0 5 10 10 10h3m-3-3 3 3-3 3M4 17h3c2 0 3-2 4-4m4-4c1-2 3-2 5-2m-3-3 3 3-3 3"/>',sound:'<path d="M3 9v6h4l5 4V5L7 9zm13-2a7 7 0 0 1 0 10m2-13a11 11 0 0 1 0 16"/>',flag:'<path d="M5 22V3m0 1c7-3 7 3 15 0v11c-8 3-8-3-15 0"/>'};
 ICON.maximize='<path d="M8 3H3v5m0-5 7 7M16 3h5v5m0-5-7 7M3 16v5h5m-5 0 7-7m11 2v5h-5m5 0-7-7"/>';
+ICON.scan='<path d="M8 3H3v5m13-5h5v5M8 21H3v-5m13 5h5v-5M4 12h16M8 8h8M8 16h8"/>';
+ICON.camera='<path d="M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/>';
+ICON.bell='<path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>';
 const I=(n,cls='')=>`<svg class="svg ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICON[n]||ICON.help}</svg>`;
 const B=(label,act,cls='',attrs='')=>`<button type="button" class="btn ${cls}" data-a="${act}" ${attrs}>${label}</button>`;
 function seeded(){return {id:'maryam',title:'መልክአ ማርያም',verses:STARTER.map((opening,i)=>({opening,text:STARTER_VERSES[i]||''})),stats:{},media:{}}}
@@ -299,23 +564,754 @@ function activityDay(d){return state.activity.filter(a=>a.date===d)}
 function studyCounts(){let s=Object.values(collection().stats);return{learned:s.filter(x=>x.good>=2).length,started:s.filter(x=>x.seen>0).length,due:verses().filter((_,i)=>!stat(i)||stat(i).due<=Date.now()).length,complete:verses().filter(v=>v.text).length,unlearned:verses().filter((_,i)=>!stat(i)).length}}
 function lastDays(x=7){return Array.from({length:x},(_,i)=>{let d=new Date();d.setDate(d.getDate()-(x-1-i));return isoLocal(d)})}
 function streak(){let days=new Set(state.activity.map(x=>x.date));let d=new Date(),total=0;if(!days.has(isoLocal(d)))d.setDate(d.getDate()-1);while(days.has(isoLocal(d))){total++;d.setDate(d.getDate()-1)}return total}
-function rate(i,r){if(!indexOK(i))return;let c=collection(),s=c.stats[i]||{seen:0,good:0,again:0,ease:2.5,interval:0,due:0};let first=s.seen===0;s.seen++;s.last=Date.now();if(r==='again'){s.again++;s.interval=0;s.ease=Math.max(1.3,(s.ease||2.5)-.2);s.due=Date.now()+10*60000}else if(r==='hard'){s.interval=Math.max(.5,(s.interval||0)*1.2);s.ease=Math.max(1.3,(s.ease||2.5)-.15);s.due=addDays(s.interval)}else if(r==='good'){s.good++;s.interval=s.interval===0?1:s.interval<2?3:Math.round(s.interval*(s.ease||2.5));s.due=addDays(s.interval)}else{s.good++;s.ease=Math.min(3.0,(s.ease||2.5)+.12);s.interval=s.interval===0?4:Math.round(s.interval*s.ease*1.3);s.due=addDays(s.interval)}c.stats[i]=s;state.activity.push({date:isoLocal(),collection:c.id,index:i,kind:first?'new':'review',rating:r,time:Date.now()});if(state.activity.length>15000)state.activity=state.activity.slice(-14000);save();toast(r==='again'?'Marked for another attempt':r==='hard'?'Scheduled a closer review':'Review scheduled');}
+function rate(i,r,message){if(!indexOK(i))return;const before=message===false?null:gardenProgress();let c=collection(),s=c.stats[i]||{seen:0,good:0,again:0,ease:2.5,interval:0,due:0};let first=s.seen===0;s.seen++;s.last=Date.now();if(r==='again'){s.again++;s.interval=0;s.ease=Math.max(1.3,(s.ease||2.5)-.2);s.due=Date.now()+10*60000}else if(r==='hard'){s.interval=Math.max(.5,(s.interval||0)*1.2);s.ease=Math.max(1.3,(s.ease||2.5)-.15);s.due=addDays(s.interval)}else if(r==='good'){s.good++;s.interval=s.interval===0?1:s.interval<2?3:Math.round(s.interval*(s.ease||2.5));s.due=addDays(s.interval)}else{s.good++;s.ease=Math.min(3.0,(s.ease||2.5)+.12);s.interval=s.interval===0?4:Math.round(s.interval*s.ease*1.3);s.due=addDays(s.interval)}c.stats[i]=s;state.activity.push({date:isoLocal(),collection:c.id,index:i,kind:first?'new':'review',rating:r,time:Date.now()});if(state.activity.length>15000)state.activity=state.activity.slice(-14000);
+ if(!save())return false;
+ if(before)gardenNotice(before,message||(r==='again'?'Marked for another attempt':r==='hard'?'Scheduled a closer review':'Review scheduled'));
+ return true
+}
 function status(i){let s=stat(i);if(!s)return 'new';if(s.good>=2)return 'mastered';if(s.again>=s.good)return 'difficult';return 'learning'}
 const datestr=t=>!t?'Not yet':new Date(t).toLocaleDateString(undefined,{month:'short',day:'numeric'});
 function textLen(s,m=200){return s.length>m?s.slice(0,m-1)+'…':s}
 function download(content,name,type='application/json;charset=utf-8'){const blob=content instanceof Blob?content:new Blob([content],{type});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000)}
-function toast(s){let el=$('#toast');el.textContent=s;el.classList.add('show');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>el.classList.remove('show'),3200)}
+function toast(s,withGuide=false){let el=$('#toast');el.textContent=s;el.classList.toggle('with-guide',withGuide);if(withGuide)el.insertAdjacentHTML('afterbegin',guideIcon());el.classList.add('show');clearTimeout(toastTimeout);toastTimeout=setTimeout(()=>el.classList.remove('show'),3200)}
 function setTab(v){readerVisible=false;if(tab==='audio'&&v!=='audio')stopAudio();tab=v;modal='';if(v==='practice'&&practiceMode==='review')reviewIndex=null;render()}
 function selectCollection(id){readerVisible=false;if(!state.collections.some(c=>c.id===id))return;stopAudio();state.active=id;studyIndex=fullIndex=audioIndex=0;studyLevel=0;studyHint=0;gridOpened.clear();gridActive=null;gridPage=0;gridChallenge=null;gridLastResult=null;fullOpen.clear();nextAt=0;nextResult=null;sequence=null;completePracticeIndex=0;completePracticeWords={};completePracticeDone.clear();reviewIndex=null;save();render()}
 const safeSelect=(options,current)=>options.map(x=>`<option value="${E(x[0])}" ${String(x[0])===String(current)?'selected':''}>${E(x[1])}</option>`).join('');
-function sidebar(){const menus=[['home','home','Overview'],['study','book','Memorize'],['order','grid','Ordering grid'],['full','layers','Full መልክእ'],['practice','brain','Practice & review'],['audio','music','Audio studio'],['library','library','My collections']];return `<aside class="sidebar"><div class="brand"><div class="brand-mark">✣</div><div><div class="brand-name geez">መልክእ</div><div class="brand-sub">Memory Garden</div></div></div><div class="nav-label">Your studio</div>${menus.map(([k,ic,name])=>`<button class="navbtn ${tab===k?'active':''}" data-a="tab" data-v="${k}">${I(ic)}<span>${name}</span>${k==='practice'&&dueDue()>0?`<span class="badge-count">${dueDue()}</span>`:''}</button>`).join('')}<div class="side-bottom"><div class="side-note"><span class="side-caption">TODAY'S PRACTICE</span><strong>${activityDay(isoLocal()).length} <span class="small muted">sessions</span></strong><div class="progress-rail"><span style="width:${Math.min(100,Math.round(activityDay(isoLocal()).length/Math.max(1,Number(state.settings.dailyReview))*100))}%"></span></div><p>${streak()} day streak · local & offline</p></div><div class="side-foot">Built for intentional memorization · Web App 1.0</div></div></aside>`}
+/* v4.8 • Original low-resolution sprites. One logical pixel per square. */
+const guides=[
+ {name:'Selam',role:'The reader',tip:'Read the verse once. Cover it and begin with the opening.'},
+ {name:'Kero',role:'The highland fox',tip:'Try a verse again after a short pause. Rate both attempts.'},
+ {name:'Lomi',role:'The songbird',tip:'Recite the openings in order. Turn over a tile when you need a hint.'}
+];
+const spritePalette={
+ k:'#21182f',p:'#43304b',v:'#735076',l:'#b28092',
+ w:'#fff4d5',i:'#f0d6ab',j:'#c9a390',h:'#997080',
+ a:'#713843',b:'#a95940',c:'#df8350',d:'#ffb864',
+ f:'#fffadc',o:'#ffde79',g:'#f7a634',e:'#b16728',
+ r:'#9e3344',s:'#df4848',t:'#ff7c54',x:'#ffb894',
+ u:'#325567',n:'#47988a',m:'#7dd8a3',y:'#c5f4ad',
+ z:'#8e75d4',q:'#ceb6ff',B:'#5644a0',W:'#ffffff'
+};
+const sprites={
+ selam:[
+ '...........kkkkkkkk...........',
+ '.........kkwwwwwwwwkk.........',
+ '........kwwwiiiiiiwwwk........',
+ '.......kwwiiwwwwwwiiwwk.......',
+ '......kwwiwwwggggwwwiwwk......',
+ '.....kwwiwwggwooowggwiwwk.....',
+ '.....kwiwwowwkkkkkkwoowwk.....',
+ '....kwwiwoowkkppppkkwowiik....',
+ '....kwiwowkkkppkppppkkwwik....',
+ '...kwwiwkkppkkkpkkpppkkwiik...',
+ '...kwiwkkppkkbabbbkkppkkwik...',
+ '...kwiwkppkbbccccccbkppkwik...',
+ '...kiwwkkkbbccccccccbkkkwik...',
+ '...kiwikabbccccccccccbbkiik...',
+ '...kiwikabckkcccccckkcbkijjk..',
+ '..kiwwikabckWcccccckWcbkijjk..',
+ '..kiwwikabbkkcccccckkcbkijjk..',
+ '..kiijjkabcttcccccccttbkjjik..',
+ '..kjijjikabbcccaacccbbkijjik..',
+ '.kiiwjjijkabbbbbbbbbakijiiik..',
+ '.kiiwwjijjkkkkkkkkkkkjiwiwjik.',
+ '.kjwwwiwiwwijhrrrhjiwwwiwwjik.',
+ '.kjiwwowwwiikkrrrkkiwwwowwjjk.',
+ '.khiwogwkkkkooekkookkkwgwijhk.',
+ '.kjiiogkwiiidooookiiiwkogwjjk.',
+ '..kjiwwkroooiggggiooorkwiijk..',
+ '..kjiwckrrrrreeeerrrrrkcwijk..',
+ '..kjiwkbbroorrjjrroorbbkwijk..',
+ '..khiwkcbrrgrrjjrrgrrbckwjhk..',
+ '..khijkbbkrrrrjjrrrrkbbkjjhk..',
+ '...khijjkkkrrrjjrrrkkkjjihk...',
+ '....kjiiwwikkkkkkkkiwwiijk....',
+ '....kjiwwwooooogoooowwwijk....',
+ '....khjwwwwiiiiiiiiwwwwjhk....',
+ '.....kkjjiiwwwwwwwwiijjkk.....',
+ '.......kkkaakkkkkkaakkk.......',
+ '.........kkkk....kkkk.........'
+ ],
+ kero:[
+ '.....kk...........kk..........',
+ '....kdtk.........ktdk.........',
+ '....kddtk.......ktddk.........',
+ '....kdadtk.....ktdadk.........',
+ '....kdaatkkkkkkktaadk.........',
+ '....kdaqtcdddddcqpadk.........',
+ '....kcptdddddddddtpck.........',
+ '....kctdddddddddddtck.........',
+ '...kctdddodddddodddtck........',
+ '...kctdddddffddddddtck........',
+ '..kcwtddkkdffdkkdddtwck...kk..',
+ '..kwwctdkWciickWddtcwwk..kddk.',
+ '.kwwwictkkciickkctciwwwkkdddk.',
+ '..kiwwwcciwwwwicccwwwikdddttk.',
+ '...kiwwwiwkkkkiwwwwwikdddttck.',
+ '....kjiwwwikkkiwwwwijkddtcwwk.',
+ '.....kkjiwwwwwwwwwijkdtcwwwik.',
+ '......kkkrrrrrrrrkkkctwwwwijk.',
+ '......kctkssggsskctkbbwwwijk..',
+ '.....kctddkoookdddtckbwiijk...',
+ '.....kctddwkgkwdddtckbijkk....',
+ '.....kcttdwiwiwdtttckkkk......',
+ '.....kbcttwiwiwttccbk.........',
+ '.....kbbcckjjjkccbbbk.........',
+ '......kkkppkkkppkkkk..........',
+ '........kkk...kkk.............'
+ ],
+ lomi:[
+ '..............kk...kk.........',
+ '............kkggkkkok.........',
+ '...........koffoddooook.......',
+ '...........koddggggggk........',
+ '........kkkggggoookkk.........',
+ '......kknoooooooooodgkk.......',
+ '.....knooggggoogggggggk.......',
+ '....knoogggggooooggggggk......',
+ '....kuoggggggooooooggggk......',
+ '...kunoogggoowwwwwogggggk.....',
+ '...kunngoowwwwwwkkwoooogk.....',
+ '...kunngowwwwwwkWWkwwwwwkk....',
+ '...kuunnowwwwwwkkkkwwwwgggkk..',
+ '..kkunnnuwwwwwwwkkwwwwggggggk.',
+ '.knnnnmnnuwiixxwwwwwwwceekk...',
+ 'knmmyyymmnuiixxxwwwwwwwwik....',
+ 'knmmynmmmnuiiiwwwwwwwwwijk....',
+ 'kunnnmmnnnuiiiiiwwwwwwijjk....',
+ 'kunnmnnnnuujiiiiiwwwwiijk.....',
+ '.kuunnnuuurssgooogssrrjk......',
+ 'kkkuuukuuuuurrgggrruukk.......',
+ 'kuuupkkuuuuiiiooiiukk.........',
+ '.kkk..kkkkkijjjjkkk...........',
+ '.........kekkkkkek............',
+ '........kggk..kggk............',
+ '........kkkk..kkkk............'
+ ],
+ star:['.....k.....','....kok....','....kfk....','...kofok...','.kkofffokk.','kogfffoogek','.kkogogekk.','...kkogkk..','....kgk....','....kek....','.....k.....'],
+ flower:['....kkk....','...koook...','.kkkoookkk.','koggrrrggok','koogrfrgook','.kkgrrrgkk.','..kogggok..','..kookook..','...kknkk...','.kmnknkmnk.','..knmnmnk..','....knk....'],
+ seed:['......kk....','.....kmnk...','....kmnnk...','.kk.kmnk....','kmnkkmk..kk.','knmnkmkkymnk','.kkmnkmmnnk.','...knknnkk..','...knnkk....','..kkbnkkk...','.kabccbaak..','kkkkkkkkkkk.'],
+ clock:['.kkkkkkkkkk.','koggggggggok','.kiffffffik.','.kvqqqqqqvk.','..kvzqqzvk..','...kvzzvk...','....kzzk....','...kziizk...','..kqziizqk..','.kqqiiiiqqk.','.kiwwwwwwik.','koggggggggok','.kkkkkkkkkk.'],
+ flame:['.....kk.....','....kdk.....','....kdtk....','...kddtk.kk.','...ktddtktk.','.kkstddtstk.','.ktstddggtsk','ktstddooogsk','kstsgoffogsk','krstgoffogsk','.krstgoogsk.','..krrsgsrk..','...kkkkkk...'],
+ book:['.kkkk...kkkk.','kiffikkkiffik','kifffikifffik','kiijjikijjiik','kifffikifffik','kiijjikijjiik','kifffikifffik','kiijjikijjiik','kiiiiiikiiiik','krkkkiikkkkrk','krogrkkkrgork','.kkkkkkkkkkk.']
+};
+const guideIds=['selam','kero','lomi'];
+const pixelImages=new Map();
+function drawSprite(ctx,key,cx,bottom){
+ const rows=sprites[key],left=Math.round(cx-Math.max(...rows.map(r=>r.length))/2);
+ rows.forEach((row,y)=>{for(let x=0;x<row.length;x++){
+  const color=spritePalette[row[x]];
+  if(color){ctx.fillStyle=key==='selam'&&row[x]==='c'?'#c37344':color;ctx.fillRect(left+x,bottom-rows.length+y,1,1)}
+ }});
+}
+function pixelImage(key){
+ if(!pixelImages.has(key)){
+  const canvas=document.createElement('canvas'),rows=sprites[key];
+  const size=Math.max(rows.length,...rows.map(row=>row.length))+2;
+  canvas.width=canvas.height=size;
+  const ctx=canvas.getContext('2d');
+  if(!ctx)return '';
+  drawSprite(ctx,key,size/2,Math.floor((size+rows.length)/2));
+  pixelImages.set(key,canvas.toDataURL());
+ }
+ return `<img class="garden-pixel pixel-${key}" width="32" height="32" src="${pixelImages.get(key)}" alt="" aria-hidden="true" draggable="false">`;
+}
+/* The garden is painted only when the guide or today's flowers change.
+   Integer drawing keeps the landscape crisp on a 352 × 120 pixel grid. */
+function paintLandscape(ctx,guide,blooms){
+ const W=352,H=120;
+ let seed=2597;
+ const rand=n=>Math.floor((seed=seed*16807%2147483647)*n/2147483647);
+ const box=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(Math.round(x),Math.round(y),w,h)};
+ function oval(x,y,w,h,c){
+  for(let j=-h;j<=h;j++){let s=Math.floor(w*Math.sqrt(1-j*j/((h+.35)*(h+.35))));box(x-s,y+j,1+2*s,1,c)}
+ }
+ function shine(x,y,size=1,color='#ffe3a6'){
+  box(x-size,y,1+size*2,1,color);box(x,y-size,1,1+size*2,color);box(x,y,1,1,'#fff9d9')
+ }
+ function light(x,y,r,color){
+  const glow=ctx.createRadialGradient(x,y,0,x,y,r);glow.addColorStop(0,color);glow.addColorStop(1,color.slice(0,7)+'00');box(x-r,y-r,2*r,2*r,glow)
+ }
+ const sky=ctx.createLinearGradient(0,0,0,75);
+ ['#1d1c42','#453064','#8f4d80','#d87581','#ffa56f','#ffde92'].forEach((c,i)=>sky.addColorStop(i/5,c));
+ box(0,0,W,H,sky);light(218,52,78,'#ffab6890');
+ for(let i=0;i<134;i++)box(rand(W),rand(42),1,1,['#fad594','#bd8baa','#9878b6','#ffeecc'][rand(4)]);
+ for(const [x,y] of [[154,18],[231,12],[302,31],[185,32],[274,17],[112,24],[166,9]])shine(x,y);
+ light(203,26,32,'#ffb86a88');oval(203,26,14,14,'#ffbd753d');oval(203,26,11,11,'#ffcf88');oval(203,25,10,10,'#fff3bf');oval(203,24,9,9,'#fff8d3');
+ function cloud(x,y,w){
+  const tint=y<25?'#835281':'#d87483';
+  for(let j=0;j<8;j++){const dx=x+rand(w),h=1+rand(5);box(dx,y-h,5+rand(w/2),h,tint);box(dx-4,y+h%2-1,10+rand(w/2),1,y<25?'#b6698f':'#ffab85')}
+  box(x-6,y+2,w>>1,1,'#ffb177')
+ }
+ cloud(105,21,49);cloud(162,34,27);cloud(277,23,26);cloud(202,41,24);cloud(113,48,40);cloud(287,45,40);
+ for(let i=0;i<45;i++)box(rand(W),38+rand(23),3+rand(23),1,'#ffd2904d');
+ // Layered escarpments above the valley.
+ function ridge(points,hue,edge,shadow){
+  let y=0;
+  for(let j=1;j<points.length;j++){
+   let [x0,y0]=points[j-1],[x1,y1]=points[j];
+   for(let x=x0;x<x1;x++){
+    const target=y0+(y1-y0)*(x-x0)/(x1-x0);
+    y=Math.round(target)+(rand(5)===0?1:0);
+    box(x,y,1,H-y,hue);
+    box(x,y,1,1+(y1>y0?rand(5):rand(2)),edge);
+    if(rand(3)===0)box(x,y+2+rand(5),1,1+rand(12),shadow)
+   }
+  }
+ }
+ ridge([[0,60],[118,43],[149,52],[167,40],[175,39],[183,49],[196,56],[213,48],[220,48],[228,44],[255,62],[295,45],[306,34],[318,33],[352,47]],'#98517a','#c76c7b','#8d4d75');
+ ridge([[0,66],[88,54],[134,32],[148,36],[158,53],[171,58],[185,58],[203,66],[232,53],[249,55],[280,56],[294,51],[310,58],[352,42]],'#634477','#935582','#563c6f');
+ ridge([[0,54],[132,48],[148,54],[172,65],[178,63],[193,70],[216,64],[222,59],[254,55],[291,66],[315,50],[328,52],[352,46]],'#44335d','#593567','#332e57');
+ box(0,71,230,13,'#995579');
+ for(let j=0;j<72;j++)box(137+rand(90),71+rand(12),1+rand(16),1,['#67457b','#bb6d83','#7c4f7b','#f6a980'][rand(4)]);
+ for(let j=0;j<18;j++)box(193+rand(13),71+rand(11),1+rand(7),1,'#ffcd83');
+ for(let j=0;j<54;j++)box(117+rand(100),67+rand(4),rand(2)+1,1,['#faa26e','#d57468','#ffd58a'][rand(3)]);
+ // Dark foliage and trees lit along one edge.
+ function cypress(x,base,height,lit){
+  box(x-1,base-height+3,3,height,'#281f3d');
+  for(let j=0;j<height-3;j++){
+   const w=Math.floor(Math.min(j/4+1,(height-j)/2,height/7));
+   box(x-w,base-height+j,2*w+1+rand(2),1,'#292541');
+   box(x-w-rand(2),base-height+j,w,1,lit?'#484054':'#373252');
+   if(rand(4)===0)box(x-w,base-height+j,1,1,lit?'#ae675d':'#5d4161')
+  }
+ }
+ function shrub(x,y,r,colors){
+  oval(x,y,r,Math.ceil(r/2),colors[0]);
+  for(let j=0;j<r*2;j++){
+   const dx=rand(r*2)-r,dy=rand(Math.ceil(r/2)),xx=x+dx,yy=y-dy+Math.round(dx*dx/(3*r));
+   const rad=1+rand(3);
+   oval(xx,yy,rad,rad,colors[1]);
+   box(xx-rad,yy-rad,rad+1,1,colors[2]);
+   if(rand(3)===0)box(xx-rad+1,yy-rad-1,rad,1,colors[3])
+  }
+ }
+ const violet=['#29223e','#3d2c51','#5b365e','#8c4867'];
+ const leaves=['#182239','#263949','#405552','#74805c'];
+ const pink=['#582846','#843556','#b94b66','#ed8272'];
+ for(let j=0;j<20;j++)cypress(220+rand(137),75+rand(5),12+rand(19),false);
+ for(let j=0;j<15;j++)shrub(219+rand(133),70+rand(6),6+rand(6),violet);
+ cypress(218,73,32,true);cypress(224,71,25,true);cypress(287,74,36,true);cypress(293,74,24,true);
+ // Round chapel, stepped roof, gold finial and illuminated doors.
+ box(225,68,56,7,'#302039');box(227,49,52,22,'#65334c');box(229,51,48,17,'#ba6557');
+ for(let i=0;i<8;i++){
+  const x=229+6*i;
+  box(x,54,5,13,i<4?'#f2ad69':'#db865e');box(x,53,5,2,'#95505a');
+  box(x,55,1,12,'#ffd985');box(x,66,5,2,'#8d4250');
+  box(x+1,56,3,9,'#66324a');box(x+2,55,1,2,'#66324a');box(x+2,57,1,7,'#ffcb70');box(x+2,58,1,4,'#fff4a8');
+ }
+ box(227,68,52,2,'#d97b57');box(225,70,56,1,'#ffbc71');
+ box(246,54,14,16,'#713147');box(248,53,10,17,'#ffb659');
+ box(249,54,8,16,'#472036');box(250,56,6,14,'#ffc862');box(251,56,4,14,'#fff6b8');box(252,55,2,2,'#ffe590');box(252,55,1,14,'#e48547');
+ for(let j=0;j<4;j++){box(246-2*j,70+2*j,14+4*j,2,'#784050');box(246-2*j,70+2*j,14+4*j,1,'#ffa85f')}
+ box(222,50,62,3,'#441e3d');box(220,49,66,2,'#6d2946');
+ for(let i=0;i<=21;i++){
+  const width=1+Math.round(i*1.48),y=28+i;
+  box(253-width,y,width*2+1,1,'#832c48');box(253-width,y,width+2,1,'#cb474a');
+  for(let j=-4;j<5;j++){
+   const x=253+Math.round(width*j/5);box(x,y,1+Math.floor(width/14),1,j<0?'#e26049':'#ab3c48');
+   if(i%4===1)box(x+1,y,2,1,j<0?'#f88b54':'#c64a46')
+  }
+  box(253-width,y,2,1,'#ff985a');box(253+width,y,1,1,'#551e39')
+ }
+ box(219,49,68,1,'#ffb961');box(221,51,64,1,'#f58f4d');
+ for(let j=223;j<285;j+=4)box(j,52,1,1,'#ffcf75');
+ box(251,26,5,3,'#e18942');box(252,23,3,5,'#ffda71');box(253,14,1,12,'#fff388');
+ box(249,18,9,1,'#ffdb77');for(const [x,y] of [[253,14],[253,22],[249,18],[257,18]])shine(x,y,1,'#ffd971');
+ box(252,17,3,3,'#ffe87f');box(253,18,1,1,'#ce7138');light(253,62,17,'#ffb14b88');
+ // A sunlit, winding path and its banks.
+ box(0,78,W,43,'#2a3344');
+ for(let j=0;j<820;j++)box(rand(W),78+rand(42),1+rand(6),1,['#404154','#58465c','#54405b','#23293e','#2a404a'][rand(5)]);
+ for(let j=0;j<43;j++){
+  const mid=253+Math.sin(j*.162)*(.58*j+3)+.29*j,width=Math.round(4+j*.53);
+  const x=Math.round(mid-width);
+  box(x-rand(4),78+j,2*width+rand(5),1,j<11?'#ee9764':j<24?'#bb6a63':'#8e525a');
+  for(let k=0;k<5;k++)box(x+rand(width*2),78+j,1+rand(width/2),1,['#ffbf78a6','#69345199','#ea836880'][rand(3)])
+ }
+ for(let j=0;j<11;j++)shrub(212+rand(29),74+rand(5),6+rand(5),j%3?leaves:pink);
+ for(let j=0;j<11;j++)shrub(276+rand(59),74+rand(5),6+rand(5),j%4?leaves:pink);
+ for(let j=0;j<20;j++)shrub(117+rand(111),88+rand(10),10+rand(10),j%3?leaves:violet);
+ cypress(166,90,40,true);cypress(177,90,26,true);cypress(155,86,55,true);
+ function lamp(x,y){
+  box(x-1,y-13,3,14,'#261c30');box(x-3,y-15,7,8,'#592d3e');box(x-2,y-14,5,6,'#ffa737');box(x-1,y-14,3,5,'#fff6ae');
+  box(x-4,y-16,9,2,'#281e36');box(x-2,y-18,5,2,'#532e46');box(x,y-19,1,1,'#ffcb82');box(x-4,y-7,9,1,'#281f37');
+  light(x,y-11,15,'#ffb13c9e')
+ }
+ lamp(232,88);lamp(286,84);
+ for(let j=0;j<30;j++)shrub(95+rand(141),105+rand(18),12+rand(11),j%3?leaves:pink);
+ for(let j=0;j<10;j++)shrub(330+rand(27),97+rand(26),9+rand(8),j%4?leaves:violet);
+ // Flowering tree arching over the garden.
+ for(let j=0;j<83;j++){
+  const x=349-Math.sin(j*.06)*6;
+  box(x-6,j,15,1,'#221831');box(x-7,j,3,1,'#54304a');
+  if(j<42){box(305+j,j,10,1,'#261936');box(305+j,j,2,1,'#7e3a53')}
+  if(j>25&&j<60)box(301+j*.75,j,6,1,'#281a37')
+ }
+ for(let i=0;i<12;i++)shrub(302+rand(58),rand(18)-2,10+rand(14),violet);
+ for(let i=0;i<11;i++)shrub(339+rand(27),25+rand(36),9+rand(9),i%3?pink:violet);
+ for(let i=0;i<7;i++)shrub(300+rand(41),rand(11)-2,10+rand(9),pink);
+ for(let i=0;i<106;i++){
+  let x=136+rand(216),y=88+rand(32);
+  if(x>229&&x<318)continue;
+  box(x,y,1,3,'#558275');box(x-1,y,2,1,['#ffb952','#fb7772','#b464a2','#ead275'][rand(4)])
+ }
+ for(let j=0;j<25;j++){let x=169+rand(170),y=73+rand(40);light(x,y,4,'#ff9c3e65');box(x,y,1,1,'#ffdb78')}
+ oval(307,106,17,3,'#191832');oval(307,105,11,2,'#15142b');
+ drawSprite(ctx,guideIds[guide],307,106);
+ for(const [x,y] of [[290,76],[321,63],[187,51],[268,35],[204,85],[331,90]])shine(x,y,1);
+ for(let j=0;j<3;j++){
+  const x=255+j*14,y=104+(j===1?3:0);
+  oval(x,y,7,2,'#251d36');
+  if(blooms&(1<<j)){light(x,y-6,13,'#ffb342bb');drawSprite(ctx,'flower',x,y);shine(x-4,y-14)}
+  else{box(x-1,y-4,2,4,'#75b477');box(x-4,y-5,3,3,'#54966d');box(x+1,y-6,3,3,'#8ece80');box(x-3,y-5,2,1,'#b7d88e')}
+ }
+}
+let gardenPicture;
+function gardenImage(guide,blooms){
+ if(!gardenPicture||gardenPicture.guide!==guide||gardenPicture.blooms!==blooms){
+  const canvas=document.createElement('canvas');canvas.width=352;canvas.height=120;
+  const ctx=canvas.getContext('2d');if(!ctx)return '';
+  paintLandscape(ctx,guide,blooms);
+  gardenPicture={guide,blooms,src:canvas.toDataURL()};
+ }
+ return `<img class="garden-landscape" alt="" draggable="false" width="352" height="120" src="${gardenPicture.src}">`
+}
+
+/* XP and daily flowers are derived from v4 ratings and completed grid runs.
+   The only new device preference is the chosen guide. It is optional. */
+const GUIDE_PREF='melkea-garden-guide';
+let guideIndex=0;
+try{guideIndex=Math.max(0,guideIds.indexOf(localStorage.getItem(GUIDE_PREF)))}catch(e){}
+function guideIcon(i=guideIndex){return pixelImage(guideIds[i])}
+function gardenProgress(){
+ const c=collection(),today=isoLocal(),counts=new Map();
+ for(const a of state.activity){
+  if(a.collection===c.id&&a.date===today&&indexOK(a.index)){
+   counts.set(a.index,(counts.get(a.index)||0)+1);
+  }
+ }
+ const xp=c.verses.reduce((total,_,i)=>{
+  const seen=c.stats[i]?.seen;
+  return total+(Number.isSafeInteger(seen)&&seen>0?seen*10:0)
+ },0);
+ const gridDone=(c.gridRuns||[]).some(run=>{
+  const time=new Date(run.date);
+  return run.total===n()&&Number.isFinite(time.getTime())&&isoLocal(time)===today
+ });
+ const target=Math.min(3,n());
+ const tasks=[
+  {id:'study',title:target===1?'Rate one verse':`Rate ${target} different verses`,done:Math.min(target,counts.size),goal:target},
+  {id:'repeat',title:'Rate the same verse twice',done:Math.min(2,Math.max(0,...counts.values())),goal:2},
+  {id:'grid',title:gridChallenge&&!gridDone?'Continue grid challenge':'Finish a grid challenge',done:Number(gridDone),goal:1}
+ ];
+ const flowers=tasks.map(t=>t.goal>0&&t.done===t.goal);
+ const mask=flowers.reduce((value,earned,i)=>earned?value|(1<<i):value,0);
+ return {today,xp,level:1+Math.floor(xp/100),tasks,counts,mask,blooms:flowers.filter(Boolean).length}
+}
+function gardenNotice(before,message){
+ const now=gardenProgress(),delta=now.xp-before.xp;
+ const rewards=[];
+ if(now.blooms>before.blooms)rewards.push(now.blooms===3?'All 3 flowers bloomed':now.blooms-before.blooms===1?'Flower earned':'Two flowers earned');
+ if(now.level>before.level)rewards.push('Level '+now.level);
+ if(delta>0)rewards.push('+'+delta+' XP');
+ toast([message,...rewards].join(' · '),true)
+}
+function openGardenTask(id){
+ if(!n())return;
+ const {counts,tasks}=gardenProgress();
+ if(id==='grid'){
+  orderMode='grid';
+  if(gridPlayMode!=='challenge'){
+   gridPlayMode='challenge';gridOpened.clear();gridFilter='all';gridActive=null;gridLastResult=null;
+  }
+  setTab('order')
+ }else{
+  const repeat=id==='repeat',indices=verses().map((_,i)=>i);
+  const fresh=reviewCandidates().find(i=>!counts.has(i))??indices.find(i=>!counts.has(i));
+  const once=indices.find(i=>counts.get(i)===1);
+  const start=repeat?(once??counts.keys().next().value??fresh):fresh;
+  studyIndex=start??(indexOK(studyIndex)?studyIndex:0);
+  studyHint=0;studyLevel=repeat?2:0;openingCardFlipped=false;
+  setTab('study');
+  const task=tasks[repeat?1:0];
+  if(task.done<task.goal)toast(task.title+' · '+task.done+' / '+task.goal,true)
+ }
+ window.scrollTo(0,0)
+}
+function guideOptions(){
+ const garden=gardenProgress();
+ return `<p>Choose a companion for your garden. Each rating earns 10 XP, including Again. Every 100 XP adds a level to this collection.</p>
+ <div class="guide-status">${pixelImage('star')} Level ${garden.level}<span>·</span>${garden.xp} XP <span class="grow"></span>${pixelImage('flower')} ${garden.blooms} / 3 today</div>
+ <div class="guide-choices">${guides.map(({name,role,tip},i)=>`
+ <button class="guide-option" data-a="choose-guide" data-v="${i}" aria-pressed="${guideIndex===i}">
+  ${guideIcon(i)}<span class="grow"><strong>${name}</strong> <small>${role}</small><span class="guide-tip">${tip}</span></span>
+  ${guideIndex===i?I('check'):I('chev')}
+ </button>`).join('')}</div>
+ <p class="guide-note">Daily flowers grow separately in each collection and reset at local midnight. Your level stays.</p>`
+}
+function gardenHero(garden){
+ const {level,xp,mask}=garden;
+ return `<section class="hero garden-hero">
+  <div class="garden-scene" aria-hidden="true">${gardenImage(guideIndex,mask)}</div>
+  <div class="garden-level">
+   <span class="level-title">${pixelImage('star')} Level ${level}</span>
+   <span class="xp-meter" role="progressbar" aria-label="XP toward level ${level+1}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${xp%100}"><i style="width:${xp%100}%"></i></span>
+   <span class="xp-count">${xp%100} / 100 XP</span>
+  </div>
+  <h1>One verse at a time.<br><span class="geez" lang="am">በትጋት ተማር።</span></h1>
+  <div class="hero-row">
+   ${n()?B('<span class="hero-continue">Continue memorizing</span><span class="hero-short">Study now</span><span class="hero-mini">Study</span>'+I('arrow'),'tab','primary','data-v="study"'):B('Add verses '+I('plus'),'new-collection','primary')}
+   ${B(guideIcon()+' Guides','guides','guide-button',`aria-haspopup="dialog" aria-label="Choose a guide. Current guide is ${guides[guideIndex].name}"`)}
+  </div>
+ </section>`
+}
+function dailyChallenges(garden){
+ if(!n())return '';
+ return `<section class="card daily-quests" aria-labelledby="quest-heading">
+  <div class="section-title"><h2 id="quest-heading">Daily challenges</h2>
+   <span class="flower-count ${garden.blooms===3?'all-bloomed':''}">${pixelImage('flower')}${garden.blooms} / 3 flowers</span>
+  </div>
+  <div class="quest-list">${garden.tasks.map(({id,title,done,goal},i)=>{
+   const earned=done===goal;
+   return `<button type="button" class="quest ${earned?'earned':''}" data-a="garden-task" data-v="${id}" aria-label="${title}, ${done} of ${goal}. ${earned?'Flower earned. ':''}Open ${['Study','Opening practice','the ordering grid'][i]}">
+    ${guideIcon(i)}<span class="quest-content"><strong>${title}</strong>
+     <span class="quest-numbers"><span class="quest-steps" aria-hidden="true">${Array.from({length:goal},(_,j)=>`<i class="${j<done?'filled':''}"></i>`).join('')}</span>${earned?'Done':done+' / '+goal}</span>
+    </span>${earned?I('check'):I('chev','sm')}
+   </button>`
+  }).join('')}</div>
+ </section>`
+}
+function gardenStats(c,progress){
+ const days=streak();
+ return `<div class="big-grid garden-stats">${[
+  ['seed',c.learned,' / '+n(),'Verses mastered',`<div class="progress-rail"><span style="width:${progress}%"></span></div>`],
+  ['clock',dueDue(),'','Reviews ready',c.unlearned+' not yet started'],
+  ['flame',days,days===1?' day':' days','Study streak','Across all collections'],
+  ['book',c.complete,' / '+n(),'Full verses',n()===c.complete?'All texts available':(n()-c.complete)+' still to add']
+ ].map(([icon,amount,total,title,detail])=>`<div class="stat"><div class="stat-icon">${pixelImage(icon)}</div><div><b>${amount}<span class="small muted">${total}</span></b><p>${title}</p></div><div class="stat-detail">${detail}</div></div>`).join('')}</div>`
+}
+
+/* On-device scanning. Keep files, images and workers outside persisted study data. */
+let scanJob=null,scanNote='';
+const isPDF=f=>f.type==='application/pdf'||/\.pdf$/i.test(f.name);
+const isPhoto=f=>!/^image\/svg/i.test(f.type)&&(/^image\//i.test(f.type)||/\.(png|jpe?g|webp|avif|heic|heif|bmp|gif)$/i.test(f.name));
+function readImportDraft(){
+ if(!$('#import-text'))return;
+ importTitle=clean($('#import-title').value);
+ importMode=$('#import-mode').value;importRaw=$('#import-text').value;
+}
+function endScan(){
+ const job=scanJob;scanJob=null;
+ if(!job)return;
+ job.cancelled=true;job.stop?.();
+ try{job.render?.cancel()}catch(e){}
+ job.worker?.terminate().catch(()=>{});
+ job.loading?.destroy().catch(()=>{});
+ if(job.preview)URL.revokeObjectURL(job.preview)
+}
+function scanPicker(){
+ return `<input type="file" id="scan-file" accept="application/pdf,.pdf,image/*" multiple hidden>
+ <input type="file" id="scan-camera" accept="image/*" capture="environment" hidden>
+ <div class="row wrap scan-picker">${B(I('upload')+' Choose PDF or images','scan-select','outline')}${B(I('camera')+' Take photo','scan-camera','outline')}</div>`
+}
+function scanMarkup(){
+ const job=scanJob;
+ const intro='<p>Choose one PDF or several photos in reading order. Scanning happens on this device. Nothing is added until you review and save.</p>';
+ if(!job||job.phase==='error')return intro+(job?`<div class="warning" role="alert">${E(job.error)}</div>`:'')+scanPicker()+
+ '<div class="notice">For clearer text, photograph one page at a time in good light. Keep it upright and crop out the surroundings.</div>';
+ const pdf=isPDF(job.files[0]),total=job.total;
+ const info=`<div class="scan-source">${job.preview?`<img src="${E(job.preview)}" alt="First selected image">`:I('layers','lg')}
+ <div class="grow"><strong>${E(job.files[0].name)}</strong><p>${total?total+' '+(pdf?'page':'image')+(total===1?'':'s'):'Opening document…'}</p></div></div>`;
+ if(job.phase!=='ready')return info+`<div class="scan-status" role="status"><span id="scan-progress-text">${job.phase==='loading'?'Reading PDF…':'Preparing scan…'}</span>
+ <progress id="scan-progress" max="100" value="0"></progress><p>Keep this window open while the text is being read.</p></div>`;
+ return info+`${pdf?`<div class="row scan-range"><label class="field-label">From page<input inputmode="numeric" id="scan-from" class="field" type="number" value="1" min="1" max="${total}"></label>
+ <label class="field-label">To page<input inputmode="numeric" id="scan-to" class="field" type="number" value="${total}" min="1" max="${total}"></label></div>
+ <label class="field-label" for="scan-method">PDF reading method</label><select id="scan-method" class="field"><option value="auto" selected>Auto · use text when available</option><option value="ocr">Scan every page with OCR</option><option value="text">Embedded text only</option></select>`:''}
+ <label class="field-label" for="scan-lang">OCR language</label>
+ <select class="field" id="scan-lang"><option value="amh" selected>Ethiopic script · Amharic model</option><option value="eng">English</option></select>
+ <p class="scan-help">Check Geʽez letters, ፡ and ። carefully. The Amharic model can misread words, especially in ornate print or handwriting.</p>
+ ${scanPicker()}`
+}
+function scanActions(){
+ const busy=scanJob&&['loading','reading'].includes(scanJob.phase);
+ return B(busy?'Cancel scan':'Back to import','scan-back','outline')+(scanJob?.phase==='ready'?B(I('scan')+' Read text','scan-run','primary'):'')
+}
+function checkScan(job){if(scanJob!==job||job.cancelled)throw Error('Cancelled')}
+function scanProgress(job,message,progress){
+ if(scanJob!==job)return;
+ const label=$('#scan-progress-text'),bar=$('#scan-progress');
+ if(label)label.textContent=message;
+ if(bar)bar.value=Math.round(Math.max(0,Math.min(1,progress))*100)
+}
+function scanFailure(job,message){
+ if(scanJob!==job)return;
+ endScan();scanJob={phase:'error',error:message};renderModal()
+}
+async function openScanPDF(job,file){
+ const root=new URL('./vendor/pdf/',document.baseURI).href;
+ const pdfjs=await import(root+'pdf.min.js');
+ checkScan(job);
+ pdfjs.GlobalWorkerOptions.workerSrc=root+'pdf.worker.min.js';
+ const data=new Uint8Array(await file.arrayBuffer());checkScan(job);
+ job.loading=pdfjs.getDocument({data,isEvalSupported:false,useWorkerFetch:false,standardFontDataUrl:root+'standard_fonts/',wasmUrl:root+'wasm/',iccUrl:root+'iccs/'});
+ return job.loading.promise
+}
+async function selectScanFiles(input){
+ const files=Array.from(input||[]);if(!files.length)return;
+ readImportDraft();endScan();
+ const job=scanJob={files,phase:'loading',total:0};
+ modal='scan';
+ const pdf=files.length===1&&isPDF(files[0]);
+ if(!pdf&&!files.every(isPhoto)){
+  scanFailure(job,'Choose a single PDF or a group of image files.');return
+ }
+ renderModal();
+ try{
+  if(pdf){
+   job.pdf=await openScanPDF(job,files[0]);checkScan(job);job.total=job.pdf.numPages
+  }else{
+   job.total=files.length;
+   if(files.length===1)job.preview=URL.createObjectURL(files[0])
+  }
+  job.phase='ready';renderModal()
+ }catch(error){
+  scanFailure(job,error?.name==='PasswordException'?'This PDF is locked. Choose an unlocked copy.':'Could not open the PDF. Choose a readable file and check that the scanner is installed with the app.')
+ }
+}
+/* Respect PDF line endings and infer breaks where producers only position runs. */
+function pageText(content){
+ const lines=[];let line='',last=null,previousY=null;
+ const flush=()=>{if(line.trim())lines.push(line.trim());line='';last=null};
+ for(const item of content.items){
+  if(typeof item.str!=='string')continue;
+  const [, , , ,x,y]=item.transform,h=Math.max(1,Math.abs(item.height||item.transform[3])||10);
+  if(last&&Math.abs(last.y-y)>h*.55)flush();
+  if(item.str.trim()&&!line.trim()&&previousY!==null&&Math.abs(previousY-y)>2.1*h)lines.push('');
+  if(last&&x-last.right>h*.15&&line&&!/\s$/u.test(line)&&!/^\s/u.test(item.str))line+=' ';
+  line+=item.str;
+  if(item.str.trim()){last={right:x+item.width,y};previousY=y}
+  if(item.hasEOL)flush()
+ }
+ flush();return lines.join('\n').trim()
+}
+function scanScale(width,height,maxScale){
+ return Math.min(maxScale,3000/Math.max(width,height),Math.sqrt(4200000/(width*height)))
+}
+function scanCanvas(width,height){
+ const canvas=document.createElement('canvas');
+ canvas.width=Math.max(1,Math.floor(width));canvas.height=Math.max(1,Math.floor(height));
+ const ctx=canvas.getContext('2d',{alpha:false});
+ if(!ctx)throw Error('Canvas unavailable');
+ ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
+ return {canvas,ctx}
+}
+async function imageForScan(file,job){
+ const url=URL.createObjectURL(file),img=new Image();
+ try{
+  await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(Error('Unreadable photo'));img.src=url});
+  checkScan(job);
+  const w=img.naturalWidth,h=img.naturalHeight;
+  if(!w||!h)throw Error('Empty image');
+  const ratio=scanScale(w,h,1.6),{canvas,ctx}=scanCanvas(w*ratio,h*ratio);
+  ctx.drawImage(img,0,0,canvas.width,canvas.height);return canvas
+ }finally{img.removeAttribute('src');URL.revokeObjectURL(url)}
+}
+async function createOCR(job,lang,options){
+ const root=new URL('./vendor/ocr/',document.baseURI).href;
+ const {default:engine}=await import(root+'tesseract.esm.min.js');
+ checkScan(job);
+ return engine.createWorker(lang,1,{...options,workerBlobURL:false,workerPath:root+'worker.min.js',langPath:root,corePath:root+'tesseract-core-lstm.js',cacheMethod:'none',gzip:true})
+}
+async function recognizePage(job,canvas){
+ try{
+  checkScan(job);
+  if(!job.worker){
+   job.worker=await new Promise((resolve,reject)=>{
+    const timer=setTimeout(()=>reject(Error('OCR startup timed out')),90000);
+    const fail=e=>{clearTimeout(timer);reject(e)};
+    job.stop=()=>fail(Error('Cancelled'));
+    createOCR(job,job.lang,{
+     errorHandler:fail,logger:event=>{
+      if(event.status==='recognizing text')scanProgress(job,job.label+' · OCR '+Math.round(event.progress*100)+'%',(job.offset+event.progress)/job.count)
+     }
+    }).then(worker=>{
+     clearTimeout(timer);
+     if(job.cancelled){worker.terminate().catch(()=>{});return}
+     resolve(worker)
+    },fail)
+   });
+   checkScan(job);
+   await job.worker.setParameters({tessedit_pageseg_mode:'3',user_defined_dpi:'250'});
+  }
+  checkScan(job);
+  const result=await new Promise((resolve,reject)=>{
+   job.stop=()=>reject(Error('Cancelled'));
+   job.worker.recognize(canvas).then(resolve,reject)
+  });
+  checkScan(job);return clean(result.data.text)
+ }finally{canvas.width=canvas.height=1}
+}
+async function scanOne(job,index){
+ if(!job.pdf)return recognizePage(job,await imageForScan(job.files[index-1],job));
+ const page=await job.pdf.getPage(index);
+ try{
+  checkScan(job);
+  if(job.method!=='ocr'){
+   let text='';
+   try{text=pageText(await page.getTextContent())}catch(e){if(job.method==='text')throw e}
+   if(job.method==='text'||((text.match(/\p{L}/gu)||[]).length>=4&&!/[\uFFFD\uE000-\uF8FF]/u.test(text)))return text
+  }
+  checkScan(job);
+  const {width,height}=page.getViewport({scale:1});
+  const viewport=page.getViewport({scale:scanScale(width,height,3.5)});
+  const {canvas,ctx}=scanCanvas(viewport.width,viewport.height);
+  job.render=page.render({canvasContext:ctx,viewport});
+  await job.render.promise;job.render=null;
+  return await recognizePage(job,canvas)
+ }finally{page.cleanup()}
+}
+function suggestedFormat(raw){
+ if((raw.match(/^[ \t]*(?:\d{1,3}|[፩-፻]+)[.)፡።:\-\s]+.+$/gmu)||[]).length>=2)return 'numbered';
+ if((raw.match(/^[ \t]*ሰላም(?=\s|፡|$)/gmu)||[]).length>=2)return 'salam';
+ return 'blank'
+}
+async function runScan(){
+ const job=scanJob;if(!job||job.phase!=='ready')return;
+ const first=job.pdf?Number($('#scan-from').value):1,last=job.pdf?Number($('#scan-to').value):job.total;
+ if(!Number.isInteger(first)||!Number.isInteger(last)||first<1||last<first||last>job.total){toast('Enter a valid page range from 1 to '+job.total+'.');return}
+ job.method=$('#scan-method')?.value||(job.pdf?'auto':'ocr');job.lang=$('#scan-lang').value==='eng'?'eng':'amh';
+ job.phase='reading';job.count=last-first+1;renderModal();
+ const sections=[],skipped=[];let failure=false;
+ for(let index=first;index<=last;index++){
+  job.offset=index-first;job.label=(job.pdf?'Page ':'Image ')+index+' of '+job.total;
+  scanProgress(job,job.label+' · Reading…',job.offset/job.count);
+  let text='';
+  try{text=await scanOne(job,index)}catch(error){if(job.cancelled)return;failure=true}
+  if(job.cancelled)return;
+  if(text)sections.push(text);else skipped.push(index);
+  if(failure&&!job.worker&&job.stop){
+   if(last>index)skipped.push('through '+last);break
+  }
+ }
+ if(!sections.length){
+  if(failure){scanFailure(job,'The scanner could not read this selection. Try a clear JPG or PNG, a smaller page range, or reload the complete app online once.');return}
+  job.phase='ready';renderModal();toast('No text found. Try OCR, check the language or use a clearer image.');return
+ }
+ const text=sections.join('\n\n'),draft=importRaw.trim();
+ if(!importTitle||importTitle==='አዲስ መልክእ')importTitle=job.files[0].name.replace(/\.[^.]+$/,'')||'Scanned መልክእ';
+ importRaw=draft?draft+'\n\n'+text:text;
+ if(!draft)importMode=suggestedFormat(text);
+ const missed=skipped.length?' Check missing '+(job.pdf?'pages':'images')+' ('+skipped.join(', ')+').':'';
+ scanNote='Read '+sections.length+' of '+job.count+(job.pdf?(job.count===1?' page.':' pages.'):(job.count===1?' image.':' images.'))+missed+' Check letters, punctuation and verse breaks. Use a blank line between verses or choose another text format.';
+ endScan();modal='import';renderModal()
+}
+
+/* Daily reminders are a device preference, independent of collection backups. */
+const REMINDER_PREF='melkea-garden-reminder';
+const validTime=value=>typeof value==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(value);
+function readReminder(){
+ let r;
+ try{r=JSON.parse(localStorage.getItem(REMINDER_PREF))}catch(e){}
+ return {enabled:r?.enabled===true&&validTime(r.time),time:validTime(r?.time)?r.time:'19:00',notify:r?.notify===true,last:r?.last||''}
+}
+let reminder=readReminder(),reminderTimer=0,gardenDate=isoLocal();
+function persistReminder(){
+ try{localStorage.setItem(REMINDER_PREF,JSON.stringify(reminder));return true}catch(e){return false}
+}
+function hasNotifications(){
+ return !!(window.isSecureContext&&'Notification' in window&&typeof Notification.requestPermission==='function')
+}
+function reminderSettings(){
+ const allowed=hasNotifications()&&Notification.permission!=='denied';
+ return `<div class="separator"></div><div class="row between wrap"><label class="row reminder-enable"><input id="reminder-on" type="checkbox" ${reminder.enabled?'checked':''}>Daily reminder</label>
+ <input class="field" type="time" id="reminder-time" aria-label="Daily reminder time" value="${reminder.time}" required></div>
+ <p class="reminder-detail">Uses your device’s local time while Memory Garden is running.</p>
+ ${allowed?`<label class="row reminder-os"><input type="checkbox" id="reminder-notify" ${reminder.notify?'checked':''}>Also show a device notification</label>`:'<p>Device notifications are unavailable or blocked. In-app reminders still work.</p>'}
+ <div class="notice reminder-calendar"><strong>For reminders when the app is closed</strong><p>Import this daily calendar event and check its alert in your calendar. Edit or remove it there if your time changes.</p>
+ ${B(I('calendar')+' Download calendar reminder','export-reminder','outline')}</div>`
+}
+function reminderTime(date,value){
+ const [h,m]=value.split(':').map(Number),at=new Date(date);
+ at.setHours(h,m,0,0);return at
+}
+function reminderCalendar(value,now=new Date()){
+ const at=reminderTime(now,value);
+ if(at<=now)at.setDate(at.getDate()+1);
+ const localStamp=isoLocal(at).replace(/-/g,'')+'T'+value.replace(':','')+'00';
+ const utc=now.toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+ return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Memory Garden//Daily practice//EN','CALSCALE:GREGORIAN',
+ 'BEGIN:VEVENT','UID:daily-practice-'+value.replace(':','')+'@memory-garden.local','DTSTAMP:'+utc,
+ 'DTSTART:'+localStamp,'DURATION:PT10M','RRULE:FREQ=DAILY','SUMMARY:Memory Garden practice',
+ 'DESCRIPTION:Open Memory Garden and practice a verse.','TRANSP:TRANSPARENT',
+ 'BEGIN:VALARM','TRIGGER:PT0M','ACTION:DISPLAY','DESCRIPTION:Time to practice a verse',
+ 'END:VALARM','END:VEVENT','END:VCALENDAR',''].join('\r\n')
+}
+function exportReminder(){
+ const time=$('#reminder-time').value;
+ if(!validTime(time)){toast('Choose a reminder time first.');return}
+ download(reminderCalendar(time),'memory-garden-reminder.ics','text/calendar;charset=utf-8');
+ toast('Import the file in your calendar to finish setting up the alert.')
+}
+async function saveGoals(){
+ const enabled=$('#reminder-on').checked,time=$('#reminder-time').value||(!enabled?reminder.time:'');
+ if(!validTime(time)){toast('Choose a valid reminder time.');return}
+ const wantsNotification=enabled&&!!$('#reminder-notify')?.checked;
+ const now=new Date(),changed=time!==reminder.time||enabled!==reminder.enabled;
+ const last=changed?(now-reminderTime(now,time)>=60000?isoLocal(now):''):reminder.last;
+ const goals={dailyNew:Math.max(0,Math.min(100,Number($('#daily-new').value)||0)),dailyReview:Math.max(1,Math.min(300,Number($('#daily-review').value)||10))};
+ let notify=false;
+ if(wantsNotification&&hasNotifications()){
+  const button=$('[data-a="save-settings"]');button.disabled=true;
+  try{notify=Notification.permission==='granted'||(await Notification.requestPermission())==='granted'}catch(e){}
+  if(!button.isConnected)return
+ }
+ Object.assign(state.settings,goals);
+ const saved=save();
+ reminder={enabled,time,notify,last};const stored=persistReminder();
+ if(changed)$('#reminder-banner').hidden=true;
+ modal='';render();
+ if(saved)toast(!stored?'Reminder is available for this session only.':wantsNotification&&!notify?'Saved. Only the in-app reminder is available.':enabled?'Daily goals saved · Reminder at '+time:'Daily goals saved');
+ checkReminder()
+}
+async function showPracticeReminder(){
+ const banner=$('#reminder-banner');
+ banner.innerHTML=guideIcon()+`<span class="grow">Time to practice a verse</span>${B('Study','reminder-study','primary smallbtn')}${B(I('close'),'reminder-close','ghost iconbtn','aria-label="Dismiss reminder"')}`;
+ banner.hidden=false;
+ if(!reminder.notify||!hasNotifications()||Notification.permission!=='granted')return;
+ const options={body:'Time to practice a verse.',tag:'memory-garden-practice',icon:'./icons/icon-192.png'};
+ try{
+  const registration=await navigator.serviceWorker?.getRegistration();
+  if(registration?.showNotification){await registration.showNotification('Memory Garden',options);return}
+  new Notification('Memory Garden',options)
+ }catch(e){/* The visible in-app reminder remains available. */}
+}
+function checkReminder(){
+ clearTimeout(reminderTimer);
+ const now=new Date(),today=isoLocal(now);
+ if(today!==gardenDate){gardenDate=today;$('#reminder-banner').hidden=true;if(tab==='home'&&!modal)render()}
+ const late=now-reminderTime(now,reminder.time);
+ if(reminder.enabled&&late>=0&&late<5*60000&&reminder.last!==today){
+  const stored=readReminder();
+  reminder.last=today;
+  if(stored.last!==today||stored.time!==reminder.time){
+   persistReminder();showPracticeReminder()
+  }
+ }
+ reminderTimer=setTimeout(checkReminder,60050-now.getSeconds()*1000-now.getMilliseconds())
+}
+window.addEventListener('storage',e=>{if(e.key===REMINDER_PREF){reminder=readReminder();if(!reminder.enabled)$('#reminder-banner').hidden=true;checkReminder()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkReminder()});
+
+function sidebar(){const menus=[['home','home','Overview'],['study','book','Memorize'],['order','grid','Ordering grid'],['full','layers','Full መልክእ'],['practice','brain','Practice & review'],['audio','music','Audio studio'],['library','library','My collections']];return `<aside class="sidebar"><div class="brand"><div class="brand-mark">${pixelImage('flower')}</div><div><div class="brand-name geez">መልክእ</div><div class="brand-sub">Memory Garden</div></div></div><div class="nav-label">Your studio</div>${menus.map(([k,ic,name])=>`<button class="navbtn ${tab===k?'active':''}" data-a="tab" data-v="${k}">${I(ic)}<span>${name}</span>${k==='practice'&&dueDue()>0?`<span class="badge-count">${dueDue()}</span>`:''}</button>`).join('')}<div class="side-bottom"><div class="side-note"><div class="row">${guideIcon()}<span class="side-caption">TODAY’S PRACTICE</span></div><strong>${activityDay(isoLocal()).length} <span class="small muted">ratings</span></strong><div class="progress-rail"><span style="width:${Math.min(100,Math.round((Math.min(activityDay(isoLocal()).filter(a=>a.kind==='new').length,Number(state.settings.dailyNew))+Math.min(activityDay(isoLocal()).filter(a=>a.kind==='review').length,Number(state.settings.dailyReview)))/Math.max(1,Number(state.settings.dailyNew)+Number(state.settings.dailyReview))*100))}%"></span></div><p>${streak()} day streak · local & offline</p></div><div class="side-foot">Memory Garden · v4.8</div></div></aside>`}
 function dueDue(){let c=collection();return c.verses.filter((_,i)=>{let x=c.stats[i];return x&&x.due<=Date.now()}).length}
-function topbar(){return `<header class="topbar"><div class="top-left"><span class="top-kicker">THE ART OF REMEMBERING</span><div class="top-title geez">${E(collection().title)}</div></div><div class="top-actions"><select id="collection-top" class="collection-select geez" aria-label="Switch መልክእ">${safeSelect(state.collections.map(x=>[x.id,x.title]),state.active)}</select><span class="top-clock">${I('calendar','sm')} ${new Date().toLocaleDateString(undefined,{month:'short',day:'numeric'})}</span></div></header>`}
+function topbar(){return `<header class="topbar"><div class="mobile-brand"><div class="brand-mark">${pixelImage('flower')}</div><div><div class="brand-name geez">መልክእ</div><div class="brand-sub">Memory Garden</div></div></div><div class="top-left"><span class="top-kicker">THE ART OF REMEMBERING</span><div class="top-title geez">${E(collection().title)}</div></div><div class="top-actions"><select id="collection-top" class="collection-select geez" aria-label="Switch መልክእ">${safeSelect(state.collections.map(x=>[x.id,x.title]),state.active)}</select><span class="top-clock">${I('calendar','sm')} ${new Date().toLocaleDateString(undefined,{month:'short',day:'numeric'})}</span></div></header>`}
 function mobileNav(){let menus=[['home','home','Home'],['study','book','Study'],['order','grid','Order'],['practice','brain','Practice'],['more','more','More']];return `<nav class="bottom-nav" aria-label="Main sections">${menus.map(([k,ic,nm])=>`<button class="${(tab===k||(k==='more'&&['library','audio','full','more'].includes(tab)))?'active':''}" data-a="tab" data-v="${k}">${I(ic)}<span>${nm}</span></button>`).join('')}</nav>`}
 const head=(eyebrow,title,desc='',extra='')=>`<div class="page-head"><div><div class="eyebrow">${eyebrow}</div><h1>${title}</h1>${desc?`<div class="subheading">${desc}</div>`:''}</div>${extra}</div>`;
 function render(){document.body.classList.toggle('order-viewport',tab==='order'&&orderMode==='grid'&&n()>0);let screen={home:homeView,study:studyView,order:orderView,full:fullView,practice:practiceView,audio:audioView,library:libraryView,more:moreView}[tab]||homeView;$('#app').innerHTML=sidebar()+`<section class="main">${topbar()}<main class="page">${screen()}</main></section>`+mobileNav()+readerView();renderModal();if(tab==='audio')updateAudioUI();schedulePoemFit();}
 function empty(){return `<div class="empty-state"><h3>No verses yet</h3><p>Add a collection or paste your መልክእ text in Library.</p>${B(I('plus')+' Add verses','new-collection','primary')}</div>`}
-function homeView(){let c=studyCounts(),today=activityDay(isoLocal()),newDone=today.filter(a=>a.kind==='new').length,reviewDone=today.filter(a=>a.kind==='review').length,progress=n()?Math.round(c.learned/n()*100):0,days=lastDays(),max=Math.max(1,...days.map(d=>activityDay(d).length));let queue=verses().map((v,i)=>({i,v,due:stat(i)?.due||0})).filter(x=>x.due<=Date.now()).sort((a,b)=>a.due-b.due).slice(0,4);return `<section class="hero"><div class="hero-diamonds">✦ ✧ ✦</div><div class="eyebrow">YOUR DAILY PRACTICE · ${E(isoLocal())}</div><h1>One verse at a time.<br><span class="geez" style="color:var(--gold)">በትጋት ተማር።</span></h1><p>Build lasting recall through small, focused sessions. Your complete መልክእ journey, in one quiet space.</p><div class="hero-row">${B('Continue memorizing '+I('arrow'),'tab','primary','data-v="study"')}<span class="small" style="color:#e3c8a2">${E(collection().title)} · ${n()} verses</span></div></section><div class="big-grid"><div class="stat"><div class="stat-icon">${I('check')}</div><b>${c.learned}<span class="small muted"> / ${n()}</span></b><p>Verses mastered</p><div class="progress-rail"><span style="width:${progress}%"></span></div></div><div class="stat"><div class="stat-icon">${I('clock')}</div><b>${dueDue()}</b><p>Reviews ready</p><div class="small gold" style="margin-top:12px">${c.unlearned} not yet started</div></div><div class="stat"><div class="stat-icon">${I('sparkles')}</div><b>${streak()} <span class="small muted">days</span></b><p>Current study streak</p><div class="small gold" style="margin-top:12px">Every session matters</div></div><div class="stat"><div class="stat-icon">${I('book')}</div><b>${c.complete}<span class="small muted"> / ${n()}</span></b><p>Full verses available</p><div class="small gold" style="margin-top:12px">${n()-c.complete} text${n()-c.complete===1?'':'s'} still to add</div></div></div><div class="dashboard-duo"><div class="card"><div class="section-title"><div><h2>Today's rhythm</h2><p>Small goals, consistent progress</p></div>${B(I('settings'),'settings','ghost iconbtn','title="Daily goals"')}</div><div class="row between"><div><div class="small muted">New verses</div><h2>${newDone}<span class="muted small"> / ${state.settings.dailyNew}</span></h2></div><span class="pill ${newDone>=state.settings.dailyNew?'olive':''}">${newDone>=state.settings.dailyNew?'Goal reached':'In progress'}</span></div><div class="progress-rail"><span style="width:${Math.min(100,newDone/Math.max(1,state.settings.dailyNew)*100)}%"></span></div><div class="row between" style="margin-top:17px"><div><div class="small muted">Review attempts</div><h2>${reviewDone}<span class="muted small"> / ${state.settings.dailyReview}</span></h2></div><span class="pill ${reviewDone>=state.settings.dailyReview?'olive':''}">${reviewDone>=state.settings.dailyReview?'Goal reached':'In progress'}</span></div><div class="progress-rail"><span style="width:${Math.min(100,reviewDone/Math.max(1,state.settings.dailyReview)*100)}%"></span></div><div style="margin-top:22px">${B('Start a review '+I('arrow'),'start-review','primary')}</div></div><div class="card"><div class="section-title"><div><h2>Last 7 days</h2><p>Review activity</p></div><span class="pill">${sum(days.map(d=>activityDay(d).length))} attempts</span></div><div class="activity-chart">${days.map(d=>`<div class="bar-day"><div class="bar" style="--h:${Math.round(12+88*activityDay(d).length/max)}%" title="${d}: ${activityDay(d).length} attempts"></div><b>${new Date(d+'T12:00').toLocaleDateString(undefined,{weekday:'short'}).slice(0,2)}</b></div>`).join('')}</div></div></div><div class="card"><div class="section-title"><div><h2>Your next verses</h2><p>Resume where you left off</p></div>${B('Open full grid '+I('arrow'),'tab','ghost','data-v="order"')}</div>${queue.length?queue.map(({i,v})=>`<button class="next-item" data-a="study-at" data-v="${i}"><span class="next-num">${i+1}</span><span class="grow"><strong class="geez">${E(v.opening)}</strong><small>${stat(i)?'Ready for review':'New verse'} · ${v.text?'Complete text available':'Opening only'}</small></span>${I('chev')}</button>`).join(''):`<p>No overdue verses. Keep practicing to strengthen recall.</p>`}</div>`}
+function homeView(){let c=studyCounts(),today=activityDay(isoLocal()),newDone=today.filter(a=>a.kind==='new').length,reviewDone=today.filter(a=>a.kind==='review').length,progress=n()?Math.round(c.learned/n()*100):0,days=lastDays(),max=Math.max(1,...days.map(d=>activityDay(d).length));let queue=verses().map((v,i)=>({i,v,due:stat(i)?.due||0})).filter(x=>x.due<=Date.now()).sort((a,b)=>a.due-b.due).slice(0,4);const garden=gardenProgress();
+ return `${gardenHero(garden)}${dailyChallenges(garden)}${gardenStats(c,progress)}
+ <div class="dashboard-duo"><div class="card"><div class="section-title"><div><h2>Today's rhythm</h2><p>Across all collections</p></div>${B(I('settings'),'settings','ghost iconbtn','title="Daily goals and reminders" aria-label="Daily goals and reminders"')}</div><div class="row between"><div><div class="small muted">New verses</div><h2>${newDone}<span class="muted small"> / ${state.settings.dailyNew}</span></h2></div><span class="pill ${newDone>=state.settings.dailyNew?'olive':''}">${newDone>=state.settings.dailyNew?'Goal reached':'In progress'}</span></div><div class="progress-rail"><span style="width:${Math.min(100,newDone/Math.max(1,state.settings.dailyNew)*100)}%"></span></div><div class="row between" style="margin-top:17px"><div><div class="small muted">Review attempts</div><h2>${reviewDone}<span class="muted small"> / ${state.settings.dailyReview}</span></h2></div><span class="pill ${reviewDone>=state.settings.dailyReview?'olive':''}">${reviewDone>=state.settings.dailyReview?'Goal reached':'In progress'}</span></div><div class="progress-rail"><span style="width:${Math.min(100,reviewDone/Math.max(1,state.settings.dailyReview)*100)}%"></span></div><div style="margin-top:22px"><div class="row wrap">${B('Start a review '+I('arrow'),'start-review','primary')}${B(I('bell')+(reminder.enabled?' '+reminder.time:' Reminder'),'settings','outline','aria-label="Daily reminder settings"')}</div></div></div><div class="card"><div class="section-title"><div><h2>Last 7 days</h2><p>Review activity</p></div><span class="pill">${sum(days.map(d=>activityDay(d).length))} attempts</span></div><div class="activity-chart">${days.map(d=>`<div class="bar-day"><div class="bar" style="--h:${Math.round(12+88*activityDay(d).length/max)}%" title="${d}: ${activityDay(d).length} attempts"></div><b>${new Date(d+'T12:00').toLocaleDateString(undefined,{weekday:'short'}).slice(0,2)}</b></div>`).join('')}</div></div></div><div class="card"><div class="section-title"><div><h2>Your next verses</h2><p>${E(collection().title)} · ${n()} verses</p></div>${B('Open full grid '+I('arrow'),'tab','ghost','data-v="order"')}</div>${queue.length?queue.map(({i,v})=>`<button class="next-item" data-a="study-at" data-v="${i}"><span class="next-num">${i+1}</span><span class="grow"><strong class="geez">${E(v.opening)}</strong><small>${stat(i)?'Ready for review':'New verse'} · ${v.text?'Complete text available':'Opening only'}</small></span>${I('chev')}</button>`).join(''):`<p>No overdue verses. Keep practicing to strengthen recall.</p>`}</div>`}
 function renderStageText(){
  const v=verses()[studyIndex],t=v.text||v.opening,words=t.trim().split(/\s+/).filter(Boolean);
  if(studyLevel===0)return {txt:poemMarkup(t),cls:'poem-render',note:v.text?'Read the complete verse closely.':'Full text missing — add it in Library to use full-text stages.'};
@@ -336,9 +1332,9 @@ function studyView(){
    <span class="flashcard-content geez">${openingCardFlipped?(v.text?poemMarkup(v.text):'<span class="flashcard-missing">Full መልክእ text has not been added for this verse yet.</span>'):E(v.opening)}</span>
    <span class="flashcard-hint">${openingCardFlipped?'Tap to return to the opening':'Tap the card to reveal the whole መልክእ'} · ${openingCardFlipped?'↶':'↻'}</span>
  </button>
- <div class="card-help">${I('sparkles','sm')} <strong>Memory cue</strong> — ${openingCardFlipped?'Read the complete verse, then flip back and try to recite it.':'Look at the opening and recall the entire መልክእ before revealing it.'}</div>
+ <div class="card-help">${guideIcon()} <strong>Memory cue</strong> — ${openingCardFlipped?'Read the complete verse, then flip back and try to recite it.':'Look at the opening and recall the entire መልክእ before revealing it.'}</div>
  `:`<div class="verse-center"><div class="verse-label">${E(collection().title)} · ${labels[studyLevel]}</div><div class="verse-text geez ${stage.cls}">${stage.txt}</div></div>
- <div class="card-help">${I('sparkles','sm')} <strong>Memory cue</strong> — ${E(stage.note)}</div>`}
+ <div class="card-help">${guideIcon()} <strong>Memory cue</strong> — ${E(stage.note)}</div>`}
  ${isCloze?`<div class="cloze-tools"><div class="row between wrap"><span class="small muted">Words revealed</span><span class="pill goldpill">${stage.shown} / ${stage.total}</span></div><div class="progress-rail"><span style="width:${stage.total?Math.round(stage.shown/stage.total*100):0}%"></span></div><div class="row wrap" style="margin-top:12px">${B(I('eye')+' Reveal next word','reveal-word','primary',stage.shown>=stage.total?'disabled':'')}${B('Reveal all','reveal-all-words','outline',stage.shown>=stage.total?'disabled':'')}${B(I('hide')+' Cover all','cover-words','outline',stage.shown===0?'disabled':'')}</div></div>`:''}
  <div class="row between wrap"><div class="row wrap">${B(I('chev'),'study-prev','outline iconbtn','title="Previous verse"')}${B('Next verse '+I('arrow'),'study-next','outline')}</div><div class="row wrap">${B('Next level '+I('arrow'),'next-level','primary',studyLevel===3?'disabled':'')}</div></div></div>
  <div class="separator"></div><div class="small muted" style="margin-bottom:11px">How well did you remember it?</div><div class="grade-row">${['again','hard','good','easy'].map((r,i)=>B(['Again','Hard','Good','Easy'][i],'study-grade',i===0?'danger':'outline',`data-v="${r}"`)).join('')}</div></div>
@@ -350,7 +1346,7 @@ function gridClock(sec){sec=Math.max(0,Math.floor(sec));return String(Math.floor
 function gridSeconds(){return gridChallenge?Math.max(0,Math.floor((Date.now()-gridChallenge.started)/1000)):0}
 function gridBest(runs=gridHistory()){return runs.slice().sort((a,b)=>a.flips-b.flips||a.seconds-b.seconds)[0]||null}
 function gridChallengeStart(){gridOpened.clear();gridActive=null;gridLastResult=null;gridChallenge={started:Date.now(),flips:0};gridFilter='all';render()}
-function gridChallengeFinish(){if(!gridChallenge)return;let runs=collection().gridRuns||(collection().gridRuns=[]),attempt={date:new Date().toISOString(),flips:gridChallenge.flips,seconds:gridSeconds(),total:n(),page:gridPage};runs.push(attempt);if(runs.length>300)runs.splice(0,runs.length-300);gridChallenge=null;gridLastResult=attempt;save();render();toast('Challenge saved — compare it with your previous attempts!')}
+function gridChallengeFinish(){if(!gridChallenge)return;const before=gardenProgress();let runs=collection().gridRuns||(collection().gridRuns=[]),attempt={date:new Date().toISOString(),flips:gridChallenge.flips,seconds:gridSeconds(),total:n(),page:gridPage};runs.push(attempt);if(runs.length>300)runs.splice(0,runs.length-300);gridChallenge=null;gridLastResult=attempt;if(save())gardenNotice(before,'Challenge saved');render()}
 function gridChallengeStats(){const hist=gridHistory(),best=gridBest(hist),last=hist.at(-1),live=gridChallenge;
  let delta=best&&live?live.flips-best.flips:null;
  return `<div class="challenge-strip" aria-live="off"><span><small>Reveals</small><b id="challenge-flips">${live?live.flips:last?.flips??'—'}</b></span><span><small>${live?'Time':'Last time'}</small><b id="challenge-clock" class="numeric">${live?gridClock(gridSeconds()):last?gridClock(last.seconds):'00:00'}</b></span><span><small>Personal best</small><b>${best?best.flips+' flips':'—'}</b></span><span><small>Vs. best</small><b id="challenge-delta" class="${delta===null?'':delta<=0?'challenge-good':'challenge-worse'}">${delta===null?'—':delta===0?'Tied':delta>0?'+'+delta+' flips':delta+' flips'}</b></span></div>`}
@@ -441,32 +1437,39 @@ async function recordStart(){if(!window.MediaRecorder||!navigator.mediaDevices?.
 function recordStop(){if(mediaRecorder?.state==='recording'){mediaRecorder.stop();render();toast('Recording saved.')}}
 function wave(){return `<div class="audio-wave" aria-hidden="true">${Array.from({length:70},(_,i)=>`<i style="--h:${10+Math.round(49*Math.abs(Math.sin(i*1.91)*Math.cos(i*.23)))}px"></i>`).join('')}</div>`}
 function audioView(){if(!n())return empty();audioIndex=Math.min(audioIndex,n()-1);let file=collection().media?.[`${audioIndex}:${audioKind}`];return `${head('LISTEN · REPEAT · RECITE','Audio studio','Learn from a teacher recording and compare it with your own recitation')}<div class="duo"><div class="card audio-panel"><div class="row between wrap"><span class="pill goldpill">VERSE ${audioIndex+1} OF ${n()}</span><select id="audio-verse" class="field geez">${safeSelect(verses().map((v,i)=>[i,`${i+1}. ${v.opening}`]),audioIndex)}</select></div><div class="center" style="padding:23px 5px 15px"><div class="small muted">CURRENT OPENING</div><h2 class="geez" style="font-size:clamp(23px,3.2vw,34px);color:var(--gold);margin-top:8px">${E(label(audioIndex))}</h2></div><div class="segmented" style="display:flex;margin-bottom:18px"><button class="grow ${audioKind==='teacher'?'active':''}" data-a="audio-kind" data-v="teacher">Teacher</button><button class="grow ${audioKind==='self'?'active':''}" data-a="audio-kind" data-v="self">My recitation</button></div>${wave()}<div class="row between" style="margin-top:14px"><span class="small" id="audio-filename">${E(file||'No recording attached yet')}</span><span class="small muted" id="audio-time">0:00 / 0:00</span></div><input type="range" id="audio-timeline" class="audio-strip" min="0" max="1000" value="0" aria-label="Audio position" style="margin:16px 0"><div class="row between wrap"><div class="row wrap">${B(I('play')+' Play recording','audio-toggle','primary','id="audio-play"')}${B(I('stop'),'audio-stop','outline iconbtn','title="Stop"')}</div><div class="row"><label class="small muted">Speed</label><select id="audio-speed" class="field">${safeSelect([['0.6','0.6×'],['0.75','0.75×'],['1','1×'],['1.25','1.25×'],['1.5','1.5×']],audioSpeed)}</select></div></div><div class="separator"></div><div class="row between wrap"><div><h3>A–B repeat & recitation pause</h3><p>Mark any two points. Replay the segment with a pause to repeat it yourself.</p></div><label class="row small"><input id="audio-repeat" type="checkbox" ${audioRepeat?'checked':''}> Repeat</label></div><div class="row wrap" style="margin-top:13px">${B('Set A at playhead','audio-set-a','outline')}${B('Set B at playhead','audio-set-b','outline')}${B('Clear A/B','audio-reset-ab','ghost')}</div><div class="row between wrap" style="margin-top:13px"><span class="pill" id="audio-a-b">Loop ${fmtTime(audioA)} → ${audioB!==null?fmtTime(audioB):'end'}</span><label class="row small muted">Pause <input type="number" id="audio-pause" class="field" min="0" max="30" step="1" value="${audioPause}" style="width:65px"> sec</label></div></div><div class="card"><div class="section-title"><h2>Your recordings</h2><span class="pill">On-device</span></div><div class="rec-card"><div><strong>Attach a teacher's audio</strong><p>MP3, M4A, WAV or supported audio format</p></div><label class="btn outline">${I('upload')} Choose file<input id="teacher-file" type="file" accept="audio/*" hidden></label></div><div class="rec-card" style="margin-top:12px"><div><strong>Practice your recitation</strong><p>Record with your microphone or upload a saved file</p></div><div class="row wrap">${mediaRecorder?.state==='recording'?B('<span class="record-light"></span> Stop recording','record-stop','danger'):B(I('mic')+' Record','record-start','primary')}<label class="btn outline">${I('upload')} Upload<input id="self-file" type="file" accept="audio/*" hidden></label></div></div><div class="separator"></div><div class="small muted" style="margin-bottom:12px">Listen to teacher and self one after another by switching the tabs, then compare pacing and pronunciation by ear. Automatic Geez speech scoring is not reliable enough to substitute for a teacher.</div><div class="row wrap">${B(I('download')+' Save current audio','audio-download','outline')}${B(I('trash')+' Remove','audio-remove','danger')}</div><div class="separator"></div><div class="small muted" style="margin-bottom:10px">After listening, how well did you recite this verse?</div><div class="grade-row">${['again','hard','good','easy'].map(r=>B(r[0].toUpperCase()+r.slice(1),'audio-grade','outline',`data-v="${r}"`)).join('')}</div><div class="notice" style="margin-top:19px">Recordings are kept in this browser's local audio storage. Export a Complete Archive from Library for a portable backup. On some phones, microphone capture may require HTTPS or a secure browser context.</div></div></div>`}
-function libraryView(){let cards=state.collections.map(c=>{let active=c.id===state.active,st=c.stats||{},learned=Object.values(st).filter(s=>s.good>=2).length;return `<div class="collection-card ${active?'active':''}"><div class="collection-icon">✣</div><div class="grow"><h3 class="geez">${E(c.title)}</h3><div class="small muted">${c.verses.length} verses · ${c.verses.filter(v=>v.text).length} full texts · ${learned} mastered</div></div><div class="row wrap">${active?`<span class="pill goldpill">Active</span>`:B('Switch','select-collection','outline',`data-v="${E(c.id)}"`)}${B(I('edit'),'edit-by-id','ghost iconbtn',`data-v="${E(c.id)}" title="Edit collection" aria-label="Edit ${E(c.title)}"`)}${B(I('trash'),'delete-by-id','ghost iconbtn collection-delete',`data-v="${E(c.id)}" title="${state.collections.length>1?'Delete collection':'Keep at least one collection'}" aria-label="Delete ${E(c.title)}" ${state.collections.length===1?'disabled':''}`)}</div></div>`}).join('');return `${head('YOUR TEXT COLLECTION','My collections','Each መልክእ has its own verses, reviews and recordings',B(I('plus')+' New መልክእ','new-collection','primary'))}<div class="duo"><div class="card"><div class="section-title"><h2>Collection library</h2><span class="pill">${state.collections.length} total</span></div><div class="collection-list">${cards}</div>${state.collections.length===1?'<p class="small muted" style="margin-top:11px">To delete this collection, first create or import another. At least one collection must remain.</p>':''}<div class="separator"></div><div class="row wrap">${B(I('edit')+' Edit current','edit-collection','outline')}${B(I('download')+' Export this text','export-collection','outline')}</div></div><div class="card"><div class="section-title"><h2>Import & backup</h2>${I('library','lg')}</div><div class="import-empty"><div style="font-size:38px;color:var(--gold)">✣</div><h3 style="margin:10px 0 7px">Bring your next መልክእ</h3><p>Paste verses, use a TXT file, import a collection JSON, or restore a complete ZIP archive.</p>${B(I('plus')+' Paste or import','import-modal','primary')}</div><div class="separator"></div><div class="row wrap">${B(I('download')+' Text & progress JSON','export-backup','outline')}${B(I('download')+' Complete archive ZIP','export-archive','primary')}</div><p style="margin-top:13px">The ZIP archive includes your collection text, review history and audio recordings stored on this device. Use it to move to another browser or device.</p><div class="notice" style="margin-top:20px">All data stays on your device. Avoid clearing this browser's site storage before exporting a backup.</div></div></div>`}
-function moreView(){const items=[['full','layers','Read complete መልክእ','Cover and reveal full verses'],['audio','music','Audio studio','Listen, loop and record'],['library','library','My collections','Import texts and create backups'],['home','calendar','Progress & daily goals','Track practice and your streak']];return `${head('YOUR WORKSPACE','Explore the studio','Everything you need to study, listen and grow')}<div class="collection-list">${items.map(([t,icon,title,desc])=>`<button class="next-item" data-a="tab" data-v="${t}" style="padding:17px"><span class="next-num">${I(icon)}</span><span class="grow"><strong>${title}</strong><small>${desc}</small></span>${I('chev')}</button>`).join('')}</div>${B(I('settings')+' Set daily goals','settings','outline')}<div class="card" style="margin-top:12px"><div class="section-title"><h2>Install Memory Garden</h2>${I('book','lg')}</div><p>Save the app to your phone or desktop home screen and study even without internet after the first successful visit.</p><div class="row wrap" style="margin-top:15px">${B(I('download')+' Install app','pwa-install','primary')}</div><p class="small muted" style="margin-top:12px">On iPad or iPhone, use Safari's Share menu → Add to Home Screen. Your collections and progress are saved on this device, not synchronized across devices. Export a Complete Archive in Library before moving from an older HTML file or changing devices.</p></div>`}
+function libraryView(){let cards=state.collections.map(c=>{let active=c.id===state.active,st=c.stats||{},learned=Object.values(st).filter(s=>s.good>=2).length;return `<div class="collection-card ${active?'active':''}"><div class="collection-icon">✣</div><div class="grow"><h3 class="geez">${E(c.title)}</h3><div class="small muted">${c.verses.length} verses · ${c.verses.filter(v=>v.text).length} full texts · ${learned} mastered</div></div><div class="row wrap">${active?`<span class="pill goldpill">Active</span>`:B('Switch','select-collection','outline',`data-v="${E(c.id)}"`)}${B(I('edit'),'edit-by-id','ghost iconbtn',`data-v="${E(c.id)}" title="Edit collection" aria-label="Edit ${E(c.title)}"`)}${B(I('trash'),'delete-by-id','ghost iconbtn collection-delete',`data-v="${E(c.id)}" title="${state.collections.length>1?'Delete collection':'Keep at least one collection'}" aria-label="Delete ${E(c.title)}" ${state.collections.length===1?'disabled':''}`)}</div></div>`}).join('');return `${head('YOUR TEXT COLLECTION','My collections','Each መልክእ has its own verses, reviews and recordings',B(I('plus')+' New መልክእ','new-collection','primary'))}<div class="duo"><div class="card"><div class="section-title"><h2>Collection library</h2><span class="pill">${state.collections.length} total</span></div><div class="collection-list">${cards}</div>${state.collections.length===1?'<p class="small muted" style="margin-top:11px">To delete this collection, first create or import another. At least one collection must remain.</p>':''}<div class="separator"></div><div class="row wrap">${B(I('edit')+' Edit current','edit-collection','outline')}${B(I('download')+' Export this text','export-collection','outline')}</div></div><div class="card"><div class="section-title"><h2>Import & backup</h2>${I('library','lg')}</div><div class="import-empty"><div style="font-size:38px;color:var(--gold)">✣</div><h3 style="margin:10px 0 7px">Bring your next መልክእ</h3><p>Paste text, open a file, or scan printed pages on this device.</p><div class="row wrap">${B(I('plus')+' Paste or import','import-modal','primary')}${B(I('scan')+' Scan PDF or images','scan-open','outline')}</div></div><div class="separator"></div><div class="row wrap">${B(I('download')+' Text & progress JSON','export-backup','outline')}${B(I('download')+' Complete archive ZIP','export-archive','primary')}</div><p style="margin-top:13px">The ZIP archive includes your collection text, review history and audio recordings stored on this device. Use it to move to another browser or device.</p><div class="notice" style="margin-top:20px">All data stays on your device. Avoid clearing this browser's site storage before exporting a backup.</div></div></div>`}
+function moreView(){const items=[['full','layers','Read complete መልክእ','Cover and reveal full verses'],['audio','music','Audio studio','Listen, loop and record'],['library','library','My collections','Import texts and create backups'],['home','calendar','Progress & daily goals','Track practice and your streak']];return `${head('YOUR WORKSPACE','Explore the studio','Everything you need to study, listen and grow')}<div class="collection-list">${items.map(([t,icon,title,desc])=>`<button class="next-item" data-a="tab" data-v="${t}" style="padding:17px"><span class="next-num">${I(icon)}</span><span class="grow"><strong>${title}</strong><small>${desc}</small></span>${I('chev')}</button>`).join('')}</div>${B(I('settings')+' Daily goals & reminders','settings','outline')}<div class="card" style="margin-top:12px"><div class="section-title"><h2>Install Memory Garden</h2>${I('book','lg')}</div><p>Save the app to your phone or desktop home screen and study even without internet after the first successful visit.</p><div class="row wrap" style="margin-top:15px">${B(I('download')+' Install app','pwa-install','primary')}</div><p class="small muted" style="margin-top:12px">On iPad or iPhone, use Safari's Share menu → Add to Home Screen. Your collections and progress are saved on this device, not synchronized across devices. Export a Complete Archive in Library before moving from an older HTML file or changing devices.</p></div>`}
 function showModal(which){modal=which;renderModal()}
-function renderModal(){let root=$('#modal-root');if(!modal){root.innerHTML='';return}let body='',heading='',actions='';
+function renderModal(){if(modal!=='scan'&&scanJob)endScan();let root=$('#modal-root');if(!modal){root.innerHTML='';return}let body='',heading='',actions='';
+if(modal==='guides'){heading='Choose your guide';body=guideOptions()}
 if(modal==='challenge-history'){heading='Challenge history';let h=gridHistory(),best=gridBest(h);body=`<p>Each attempt counts every time you uncover a box. Fewer reveals is better; time breaks ties. Results are saved separately for each መልክእ.</p><div class="notice">${h.length} completed attempt${h.length===1?'':'s'} · Best: ${best?best.flips+' reveals in '+gridClock(best.seconds):'Not yet recorded'}</div>${gridHistoryMarkup()}`;actions=B('Close','modal-close','outline')}
-if(modal==='settings'){heading='Daily practice goals';body=`<p>Daily totals count new and reviewed verses across your collections.</p><label class="field-label">New verses per day</label><input type="number" id="daily-new" class="field" min="0" max="100" value="${state.settings.dailyNew}"><label class="field-label">Review attempts per day</label><input type="number" id="daily-review" class="field" min="1" max="300" value="${state.settings.dailyReview}">`;actions=B('Save goals','save-settings','primary')}
-if(modal==='new-collection'||modal==='import'){heading=modal==='new-collection'?'Create or import መልክእ':'Import a መልክእ';body=`<p>Quickest method: paste the full text below and choose how the verses are separated. The app proposes opening phrases which you can correct before saving.</p><label class="field-label">Collection title</label><input class="field geez" id="import-title" style="width:100%" value="${E(importTitle||'አዲስ መልክእ')}" placeholder="መልክአ ..."><div class="row wrap" style="margin-top:10px"><div class="grow"><label class="field-label">Text format</label><select id="import-mode" class="field" style="width:100%">${safeSelect([['auto','Detect automatically'],['pipe','One verse per line: opening | full text'],['numbered','Numbered verses (1., ፩., 2., ...)'],['blank','Verses separated by blank lines'],['line','One complete verse per line']],importMode)}</select></div><label class="btn outline" style="align-self:flex-end;margin-bottom:0">${I('upload')} Open TXT / JSON / ZIP<input id="import-file" type="file" accept=".txt,.text,.json,.zip,text/plain,application/json,application/zip" hidden></label></div><label class="field-label">Paste verse text</label><textarea id="import-text" class="field geez" rows="10" placeholder="ለዝክረ ስምኪ | ሰላም ሰላም ለዝክረ ስምኪ ...\nለሥዕርተ ርእስኪ | ሰላም ለሥዕርተ ርእስኪ ...">${E(importRaw)}</textarea><div class="small muted">Use <strong>opening | full text</strong> for the most accurate results. Or paste complete numbered verses and verify the openings in the next step.</div>`;actions=B(I('eye')+' Preview parsed verses','import-preview','primary')}
+if(modal==='settings'){
+ heading='Daily goals & reminders';body=`<p>Daily totals include all your collections.</p><div class="row goal-fields">
+ <label class="field-label">New verses per day<input type="number" id="daily-new" class="field" min="0" max="100" value="${E(state.settings.dailyNew)}"></label>
+ <label class="field-label">Reviews per day<input type="number" id="daily-review" class="field" min="1" max="300" value="${E(state.settings.dailyReview)}"></label></div>${reminderSettings()}`;
+ actions=B('Save settings','save-settings','primary')
+}
+if(modal==='scan'){heading='Scan PDF or images';body=scanMarkup();actions=scanActions()}if(modal==='new-collection'||modal==='import'){heading=modal==='new-collection'?'Create or import መልክእ':'Import a መልክእ';body=`<p>Paste verses, open a file or scan pages. Review each opening before saving.</p>${scanNote?`<div class="notice scan-review" role="status">${E(scanNote)}</div>`:''}<label class="field-label">Collection title</label><input class="field geez" id="import-title" style="width:100%" value="${E(importTitle||'አዲስ መልክእ')}" placeholder="መልክአ ..."><div class="row wrap import-format"><div class="grow"><label class="field-label" for="import-mode">Text format</label><select id="import-mode" class="field" style="width:100%">${safeSelect([['auto','Detect automatically'],['pipe','One verse per line: opening | full text'],['numbered','Numbered verses (1., ፩., 2., ...)'],['blank','Verses separated by blank lines'],['salam','Each verse begins with ሰላም'],['line','One complete verse per line']],importMode)}</select></div><div class="import-file-buttons"><label class="btn outline">${I('upload')} TXT / JSON / ZIP<input id="import-file" type="file" accept=".txt,.text,.json,.zip,.pdf,text/plain,application/json,application/zip,application/pdf,image/*" hidden></label>${B(I('scan')+' PDF / images','scan-open','outline')}</div></div><label class="field-label" for="import-text">${scanNote?'Check and edit the scanned text':'Paste verse text'}</label><textarea id="import-text" class="field geez" rows="10" placeholder="ለዝክረ ስምኪ | ሰላም ሰላም ለዝክረ ስምኪ ...\nለሥዕርተ ርእስኪ | ሰላም ለሥዕርተ ርእስኪ ...">${E(importRaw)}</textarea><div class="small muted">Use <strong>opening | full text</strong> for the most accurate results. Or paste complete numbered verses and verify the openings in the next step.</div>`;actions=B(I('eye')+' Preview parsed verses','import-preview','primary')}
 if(modal==='preview'){heading='Review extracted verses';body=`<p>Check every opening before saving, especially the ones marked as automatically inferred. Correct them directly in the fields below.</p><label class="field-label">Collection title</label><input id="preview-title" class="field geez" style="width:100%" value="${E(importTitle)}"><div class="row between" style="margin:13px 0"><span class="pill">${importItems.length} verse${importItems.length===1?'':'s'}</span><span class="pill goldpill">${importWarnings.length} inferred openings</span></div><div class="import-preview">${importItems.map((v,i)=>`<div class="import-row"><div class="row between"><label>VERSE ${i+1} · opening ${v.inferred?'(verify)':'(explicit)'}</label>${v.inferred?'<span class="pill goldpill">Check</span>':''}</div><input class="field geez" data-import-open="${i}" value="${E(v.opening)}" aria-label="Opening phrase for verse ${i+1}"><label>Complete verse</label><textarea class="field geez" rows="3" data-import-body="${i}">${E(v.text)}</textarea></div>`).join('')}</div>`;actions=B('Back','import-back','outline')+B(I('check')+' Save collection','save-import','primary')}
 if(modal==='delete'){let d=state.collections.find(c=>c.id===deleteId);if(!d){modal='';root.innerHTML='';return}heading='Delete collection?';let audioCount=Object.keys(d.media||{}).length;body=`<div class="delete-summary"><div class="delete-symbol">${I('trash')}</div><div class="grow"><h3 class="geez">${E(d.title)}</h3><p>${d.verses.length} verses · ${Object.keys(d.stats||{}).length} reviewed · ${audioCount} recording${audioCount===1?'':'s'}</p></div></div><div class="warning" style="margin-top:15px">This permanently deletes the selected መልክእ, its saved progress, review history, and stored recordings from this device. Your other collections will stay untouched.</div><p style="margin-top:12px">Want to keep a copy? Cancel and export a <strong>Complete archive ZIP</strong> from Library first.</p>`;actions=B('Cancel','modal-close','outline')+B(I('trash')+' Delete this collection','confirm-delete-collection','danger')}
 if(modal==='edit'){let d=state.collections.find(c=>c.id===editId)||collection();heading='Edit your መልክእ';body=`<p>Edit opening words one per line. In each complete verse, press Enter after each poetic line. Put <strong>---</strong> on its own line between different verses. Older one-line texts are displayed as poetry automatically when they use ፡ or ። punctuation.</p><label class="field-label">Collection title</label><input class="field geez" id="edit-title" style="width:100%" value="${E(d.title)}"><label class="field-label">Opening phrases · one per line</label><textarea class="field geez" id="edit-openings" rows="9">${E(d.verses.map(v=>v.opening).join('\n'))}</textarea><label class="field-label">Complete verses · separate with ---</label><textarea class="field geez" id="edit-bodies" rows="11">${E(d.verses.map(v=>v.text).join('\n---\n'))}</textarea><div class="notice" style="margin-top:10px">Changing the order or number of openings resets this collection's memorization history. Review your verse alignment before saving.</div>`;actions=B('Cancel','modal-close','outline')+B(I('check')+' Save changes','save-edit','primary')}
-root.innerHTML=`<div class="modal-bg" role="presentation" data-a="modal-bg"><div class="modal" role="dialog" aria-modal="true" aria-label="${E(heading)}"><button class="btn ghost iconbtn modal-close" aria-label="Close" data-a="modal-close">${I('close')}</button><div class="eyebrow">MEMORY GARDEN</div><h2>${heading}</h2>${body}<div class="modal-actions">${actions}</div></div></div>`}
+root.innerHTML=`<div class="modal-bg" role="presentation" data-a="modal-bg"><div class="modal ${modal==='guides'?'guide-dialog':modal==='scan'?'scan-dialog':modal==='settings'?'settings-dialog':''}" role="dialog" aria-modal="true" aria-label="${E(heading)}"><button class="btn ghost iconbtn modal-close" aria-label="Close" data-a="modal-close">${I('close')}</button><div class="eyebrow">MEMORY GARDEN</div><h2>${heading}</h2>${body}<div class="modal-actions">${actions}</div></div></div>`}
 let editId=null,deleteId=null;
 function extractOpening(v){let s=clean(v).replace(/^\s*(?:\d+|[፩-፻፲-፺]+)[.)፡።:-]+\s*/u,'');let found=s.match(/ለ[^\s፡።,;]+(?:\s+[^\s፡።,;]+)?/u);return found?found[0]:s.split(/\s+/).slice(0,2).join(' ')}
-function parseText(raw,format='auto'){let source=clean(raw.replace(/\r/g,''));if(!source)return[];let lines=source.split('\n'),pipeCount=lines.filter(x=>x.includes('|')).length;const numbered=/^\s*(?:\d{1,3}|[፩፪፫፬፭፮፯፰፱፲፳፴፵፶፷፸፹፺፻]+)[.)፡።:\-\s]+(.+)$/u;let numberedCount=lines.filter(x=>numbered.test(x)).length;if(format==='auto')format=pipeCount>=1&&pipeCount>=lines.filter(Boolean).length*.5?'pipe':numberedCount>=2?'numbered':source.split(/\n\s*\n/).length>=2?'blank':'line';let blocks=[];
+function parseText(raw,format='auto',limit=500){let source=clean(raw.replace(/\r/g,''));if(!source)return[];let lines=source.split('\n'),pipeCount=lines.filter(x=>x.includes('|')).length;const numbered=/^\s*(?:\d{1,3}|[፩፪፫፬፭፮፯፰፱፲፳፴፵፶፷፸፹፺፻]+)[.)፡።:\-\s]+(.+)$/u;let numberedCount=lines.filter(x=>numbered.test(x)).length;if(format==='auto')format=pipeCount>=1&&pipeCount>=lines.filter(Boolean).length*.5?'pipe':numberedCount>=2?'numbered':source.split(/\n\s*\n/).length>=2?'blank':'line';let blocks=[];
 if(format==='pipe'){blocks=lines.filter(x=>clean(x)).map(s=>{let p=s.indexOf('|');return p>=0?{opening:clean(s.slice(0,p)),text:clean(s.slice(p+1)),inferred:false}:{opening:clean(s),text:'',inferred:false}})}
 else if(format==='numbered'){let cur='';for(let l of lines){let m=l.match(numbered);if(m){if(clean(cur))blocks.push(cur);cur=m[1]}else cur+='\n'+l}if(clean(cur))blocks.push(cur);blocks=blocks.map(x=>clean(x))}
+else if(format==='salam')blocks=source.split(/\n(?=[ \t]*ሰላም(?=\s|፡|$))/u).map(clean).filter(Boolean);
 else if(format==='blank')blocks=source.split(/\n\s*\n+/).map(clean).filter(Boolean);
 else blocks=lines.map(clean).filter(Boolean);
-if(format!=='pipe')blocks=blocks.map(text=>({opening:extractOpening(text),text,inferred:true}));return blocks.filter(x=>x.opening).slice(0,500)}
+if(format!=='pipe')blocks=blocks.map(text=>({opening:extractOpening(text),text,inferred:true}));return blocks.filter(x=>x.opening).slice(0,limit)}
 function oneCollectionJSON(obj,name='Imported መልክእ'){if(Array.isArray(obj))obj={title:name,verses:obj};if(!obj||typeof obj!=='object')throw Error('Not a collection JSON');let v=[];if(Array.isArray(obj.verses)&&obj.verses.every(x=>x&&typeof x==='object'&&!Array.isArray(x)))v=obj.verses.map(x=>({opening:clean(x.opening??x.start),text:clean(x.text??x.full)}));else if(Array.isArray(obj.lines))v=obj.lines.map((opening,i)=>({opening:clean(opening),text:clean(obj.verses?.[i])}));else if(Array.isArray(obj.openings))v=obj.openings.map((opening,i)=>({opening:clean(opening),text:clean(obj.fullVerses?.[i])}));else throw Error('Expected verses: [{opening, text}], lines: [], or openings: []');if(!v.length||v.length>500||v.some(x=>!x.opening))throw Error('Collection needs 1–500 valid openings');return{id:uid(),title:clean(obj.title)||name,verses:v,stats:{},media:{}}}
 function addCollection(c){state.collections.push(c);selectCollection(c.id);save()}
 function safeName(s){return s.replace(/[^\p{L}\p{N}_-]+/gu,'-').slice(0,50)||'melkea'}
 function exportCollection(){let c=collection();download(JSON.stringify({title:c.title,verses:c.verses},null,2),`${safeName(c.title)}.json`);toast('Collection JSON saved')}
 function backupObject(){return{app:'melkea-memory-garden',version:4,exportedAt:new Date().toISOString(),active:state.active,collections:state.collections,settings:state.settings,activity:state.activity}}
 function restoreJSON(obj){if(!obj||!Array.isArray(obj.collections)&&!Array.isArray(obj.decks))throw Error('Not a Memory Garden backup');let coll=(obj.collections||obj.decks).map(normalizeCollection);if(!coll.length)throw Error('No collections in backup');state={version:4,active:coll.some(x=>x.id===obj.active)?obj.active:coll[0].id,collections:coll,settings:{dailyNew:3,dailyReview:10,...obj.settings},activity:Array.isArray(obj.activity)?obj.activity:[]};save();stopAudio();studyIndex=fullIndex=audioIndex=0;studyLevel=0;studyHint=0;gridOpened.clear();fullOpen.clear();render();toast('Backup restored')}
-async function importFromFile(f){if(!f)return;let nm=f.name||'Imported';try{if(nm.toLowerCase().endsWith('.zip')){await restoreArchive(f);return}let s=await f.text();if(nm.toLowerCase().endsWith('.json')||s.trim().startsWith('{')){let obj=JSON.parse(s);if(obj.collections||obj.decks){if(confirm('Replace current collections with this complete backup?'))restoreJSON(obj)}else{addCollection(oneCollectionJSON(obj,nm.replace(/\.json$/i,'')));modal='';render();toast('New collection imported')}return}importRaw=s;importTitle=nm.replace(/\.[^.]+$/,'');modal='import';renderModal();toast('Text loaded — preview it before saving')}catch(err){alert('Import failed: '+err.message)}}
+async function importFromFile(f){if(!f)return;let nm=f.name||'Imported';try{if(nm.toLowerCase().endsWith('.zip')){await restoreArchive(f);return}let s=await f.text();if(nm.toLowerCase().endsWith('.json')||s.trim().startsWith('{')){let obj=JSON.parse(s);if(obj.collections||obj.decks){if(confirm('Replace current collections with this complete backup?'))restoreJSON(obj)}else{addCollection(oneCollectionJSON(obj,nm.replace(/\.json$/i,'')));modal='';render();toast('New collection imported')}return}scanNote='';importRaw=s;importTitle=nm.replace(/\.[^.]+$/,'');modal='import';renderModal();toast('Text loaded — preview it before saving')}catch(err){alert('Import failed: '+err.message)}}
 /* An offline ZIP archive with stored entries (no external libraries or internet). */
 const utf8=new TextEncoder(),unutf8=new TextDecoder();
 const crc32=bytes=>{let c=0xffffffff;for(let b of bytes){c^=b;for(let j=0;j<8;j++)c=(c>>>1)^(c&1?0xedb88320:0)}return(c^0xffffffff)>>>0};
@@ -478,8 +1481,28 @@ async function restoreArchive(file){let raw=new Uint8Array(await file.arrayBuffe
 async function action(a,v,el){let x=Number(v);switch(a){
 case 'tab':setTab(v);if(v==='audio')await loadAudio();break;
 case 'pwa-install':{if(window.melkeaInstallPrompt){const p=window.melkeaInstallPrompt;window.melkeaInstallPrompt=null;await p.prompt();await p.userChoice;toast('You can open Memory Garden from your home screen once installed.')}else{toast('To install: Chrome/Edge menu → Install app or Add to Home screen; iPhone/iPad: Safari Share → Add to Home Screen.')}break;}
+case 'guides':showModal('guides');$('.guide-option[aria-pressed="true"]')?.focus({preventScroll:true});break;
+case 'choose-guide':{
+ if(!Number.isInteger(x)||!guideIds[x])break;
+ guideIndex=x;let saved=true;
+ try{localStorage.setItem(GUIDE_PREF,guideIds[x])}catch(e){saved=false}
+ modal='';render();$('.guide-button')?.focus({preventScroll:true});
+ toast(guides[x].name+' is your guide'+(saved?'':' for this session'),true);break
+}
+case 'garden-task':openGardenTask(v);break;
 case 'settings':showModal('settings');break;
-case 'save-settings':{state.settings.dailyNew=Math.max(0,Math.min(100,Number($('#daily-new').value)||0));state.settings.dailyReview=Math.max(1,Math.min(300,Number($('#daily-review').value)||10));save();modal='';render();toast('Daily goals saved');break}
+case 'save-settings':await saveGoals();break;
+case 'export-reminder':exportReminder();break;
+case 'reminder-close':$('#reminder-banner').hidden=true;break;
+case 'reminder-study':$('#reminder-banner').hidden=true;setTab('study');window.scrollTo(0,0);break;
+case 'scan-open':
+ if(modal==='import'||modal==='new-collection')readImportDraft();
+ else{importRaw='';importTitle='';importMode='auto';scanNote=''}
+ showModal('scan');break;
+case 'scan-select':$('#scan-file').click();break;
+case 'scan-camera':$('#scan-camera').click();break;
+case 'scan-back':showModal('import');break;
+case 'scan-run':await runScan();break;
 case 'start-review':practiceMode='review';reviewIndex=null;reviewReveal=false;setTab('practice');break;
 case 'reader-open':readerIndex=Math.max(0,Math.min(n()-1,x));readerVisible=true;readerUncovered=true;render();break;
 case 'reader-close':readerVisible=false;render();break;
@@ -487,12 +1510,12 @@ case 'reader-prev':readerIndex=Math.max(0,readerIndex-1);render();break;
 case 'reader-next':readerIndex=Math.min(n()-1,readerIndex+1);render();break;
 case 'reader-toggle':readerUncovered=!readerUncovered;render();break;
 case 'study-level':studyLevel=Math.max(0,Math.min(3,x));studyHint=0;openingCardFlipped=false;render();break;
-case 'flip-opening-card':openingCardFlipped=!openingCardFlipped;render();break;
+case 'flip-opening-card':openingCardFlipped=!openingCardFlipped;render();$('.opening-flashcard')?.focus({preventScroll:true});break;
 case 'next-level':studyLevel=Math.min(3,studyLevel+1);studyHint=0;openingCardFlipped=false;render();break;
 case 'reveal-word':studyHint=Math.min(clean(textAt(studyIndex)||label(studyIndex)).split(/\s+/).filter(Boolean).length,studyHint+1);render();break;
 case 'reveal-all-words':studyHint=clean(textAt(studyIndex)||label(studyIndex)).split(/\s+/).filter(Boolean).length;render();break;
 case 'cover-words':studyHint=0;render();break;
-case 'study-prev':studyIndex=Math.max(0,studyIndex-1);studyHint=0;render();break;
+case 'study-prev':studyIndex=Math.max(0,studyIndex-1);studyHint=0;openingCardFlipped=false;render();break;
 case 'study-next':studyIndex=Math.min(n()-1,studyIndex+1);studyHint=0;openingCardFlipped=false;render();break;
 case 'study-at':studyIndex=x;studyHint=0;openingCardFlipped=false;setTab('study');break;
 case 'study-grade':rate(studyIndex,v);studyIndex=Math.min(n()-1,studyIndex+1);studyLevel=0;studyHint=0;render();break;
@@ -530,7 +1553,9 @@ case 'seq-new':sequence=newSequence();render();break;
 case 'seq-pick':if(sequence&&!sequence.checked&&!sequence.picked.includes(x)){sequence.picked.push(x);render()}break;
 case 'seq-undo':if(sequence&&!sequence.checked){sequence.picked=sequence.picked.slice(0,x);render()}break;
 case 'seq-back':if(sequence&&!sequence.checked){sequence.picked.pop();render()}break;
-case 'seq-check':if(sequence&&!sequence.checked&&sequence.picked.length===sequence.items.length){sequence.checked=true;sequence.items.forEach((i,j)=>rate(i,sequence.picked[j]===i?'good':'again'));render()}break;
+case 'seq-check':if(sequence&&!sequence.checked&&sequence.picked.length===sequence.items.length){const before=gardenProgress();sequence.checked=true;
+ const saved=sequence.items.map((i,j)=>rate(i,sequence.picked[j]===i?'good':'again',false));
+ if(saved.every(Boolean))gardenNotice(before,'Sequence checked');render()}break;
 case 'review-reveal':reviewReveal=true;render();break;
 case 'review-grade':rate(reviewIndex,v);reviewIndex=reviewCandidates().find(i=>i!==reviewIndex)??reviewCandidates()[0]??reviewIndex;reviewReveal=false;render();break;
 case 'review-skip':reviewIndex=(reviewIndex+1)%Math.max(1,n());reviewReveal=false;render();break;
@@ -546,8 +1571,8 @@ case 'record-start':await recordStart();break;
 case 'record-stop':recordStop();break;
 case 'audio-grade':rate(audioIndex,v);render();break;
 case 'select-collection':selectCollection(v);break;
-case 'new-collection':importRaw='';importTitle='';importMode='auto';showModal('new-collection');break;
-case 'import-modal':importRaw='';importTitle='';importMode='auto';showModal('import');break;
+case 'new-collection':importRaw='';importTitle='';importMode='auto';scanNote='';showModal('new-collection');break;
+case 'import-modal':importRaw='';importTitle='';importMode='auto';scanNote='';showModal('import');break;
 case 'edit-collection':editId=state.active;showModal('edit');break;
 case 'edit-by-id':editId=v;showModal('edit');break;
 case 'save-edit':{let d=state.collections.find(c=>c.id===editId)||collection(),title=clean($('#edit-title').value),ops=$('#edit-openings').value.replace(/\r/g,'').split('\n').map(clean);while(ops.length&&!ops[ops.length-1])ops.pop();let full=$('#edit-bodies').value.replace(/\r/g,'').split(/\n---\n/).map(clean);if(!title||!ops.length||ops.length>500||ops.some(x=>!x)){toast('Enter a title and 1–500 non-empty openings.');break}if(full.length>ops.length&&full.slice(ops.length).some(Boolean)){toast('There are more full verses than openings. Check their alignment.');break}let changed=JSON.stringify(d.verses.map(v=>v.opening))!==JSON.stringify(ops);if(changed&&Object.keys(d.stats).length&&!confirm('Changing openings will reset this collection\'s review history. Continue?'))break;d.title=title;d.verses=ops.map((opening,i)=>({opening,text:full[i]||''}));if(changed){d.stats={};d.media={};gridOpened.clear();fullOpen.clear()}save();modal='';render();toast('Collection updated');break}
@@ -572,7 +1597,9 @@ case 'confirm-delete-collection':{
  toast(!audioCleared&&hadMedia?'Collection deleted, but browser audio storage could not be fully cleared.':'Collection and its saved progress deleted.');
  break;
 }
-case 'import-preview':{importRaw=$('#import-text').value;importTitle=clean($('#import-title').value)||'አዲስ መልክእ';importMode=$('#import-mode').value;importItems=parseText(importRaw,importMode);importWarnings=importItems.filter(v=>v.inferred);if(!importItems.length){toast('Paste at least one verse first.');break}modal='preview';renderModal();break}
+case 'import-preview':{importRaw=$('#import-text').value;importTitle=clean($('#import-title').value)||'አዲስ መልክእ';importMode=$('#import-mode').value;importItems=parseText(importRaw,importMode,501);
+ if(importItems.length>500){toast('More than 500 verses. Choose fewer pages or split the text into collections.');break}
+ importWarnings=importItems.filter(v=>v.inferred);if(!importItems.length){toast('Paste at least one verse first.');break}modal='preview';renderModal();break}
 case 'import-back':modal='import';renderModal();break;
 case 'save-import':{importTitle=clean($('#preview-title').value);if(!importTitle||!importItems.length||importItems.some(x=>!clean(x.opening))){toast('Give your collection a title and fill every opening.');break}let c={id:uid(),title:importTitle,verses:importItems.map(x=>({opening:clean(x.opening),text:clean(x.text)})),stats:{},media:{}};modal='';addCollection(c);render();toast('Collection imported with '+c.verses.length+' verses');break}
 case 'export-collection':exportCollection();break;
@@ -583,7 +1610,7 @@ case 'modal-bg':modal='';renderModal();break;
 }}
 function preventForm(e){if(e.target.id==='next-form'){e.preventDefault();if(nextResult)return;let val=clean($('#next-answer').value),target=nextAt+nextDirection;if(!val){toast('Type your answer or use Reveal.');return}nextResult={guess:val};rate(target,normalizeAnswer(val)===normalizeAnswer(label(target))?'good':'again');render()}}
 document.addEventListener('submit',preventForm);
-document.addEventListener('pointerdown',e=>{const tile=e.target.closest('.tile');if(!tile)return;clearTimeout(tileHoldTimer);const i=Number(tile.dataset.v);tileHoldTimer=setTimeout(()=>{if(indexOK(i)){suppressTileClick=true;rate(i,'again');toast('Verse '+(i+1)+' marked difficult');render()}},650)});
+document.addEventListener('pointerdown',e=>{const tile=e.target.closest('.tile');if(!tile)return;clearTimeout(tileHoldTimer);const i=Number(tile.dataset.v);tileHoldTimer=setTimeout(()=>{if(indexOK(i)){suppressTileClick=true;rate(i,'again','Verse '+(i+1)+' marked difficult');render()}},650)});
 ['pointerup','pointercancel','pointerleave'].forEach(name=>document.addEventListener(name,()=>clearTimeout(tileHoldTimer),true));
 document.addEventListener('click',e=>{let el=e.target.closest('[data-a]');if(!el)return;let a=el.dataset.a;if(a==='modal-bg'&&e.target!==el)return;action(a,el.dataset.v,el).catch(err=>{console.error(err);toast('Something went wrong: '+err.message)})});
 document.addEventListener('change',async e=>{let t=e.target;try{switch(t.id){
@@ -601,14 +1628,19 @@ case 'audio-repeat':audioRepeat=t.checked;break;
 case 'audio-pause':audioPause=Math.max(0,Math.min(30,Number(t.value)||0));break;
 case 'teacher-file':if(t.files?.[0])await attachAudio(t.files[0],'teacher');break;
 case 'self-file':if(t.files?.[0])await attachAudio(t.files[0],'self');break;
-case 'import-file':if(t.files?.[0])await importFromFile(t.files[0]);break;
+case 'scan-file':case 'scan-camera':await selectScanFiles(t.files);break;
+case 'import-file':if(t.files?.[0]){
+ const f=t.files[0];
+ if(isPDF(f)||isPhoto(f))await selectScanFiles(t.files);
+ else await importFromFile(f)
+}break;
 case 'import-mode':importMode=t.value;break;
 }}catch(err){console.error(err);toast('Could not read this file. '+err.message)}});
 document.addEventListener('input',e=>{let t=e.target;if(t.id==='audio-timeline'){if(audioDuration())audioMaster.currentTime=Number(t.value)/1000;updateAudioUI()}else if(t.dataset.importOpen!==undefined){let i=Number(t.dataset.importOpen);if(importItems[i])importItems[i].opening=t.value}else if(t.dataset.importBody!==undefined){let i=Number(t.dataset.importBody);if(importItems[i])importItems[i].text=t.value}});
 window.addEventListener('resize',schedulePoemFit,{passive:true});
 if(window.visualViewport)window.visualViewport.addEventListener('resize',schedulePoemFit,{passive:true});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&readerVisible){readerVisible=false;render();return}if(e.key==='Escape'&&modal){modal='';renderModal();return}if(['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;if(tab==='study'){if(e.key==='ArrowRight')action('study-next');if(e.key==='ArrowLeft')action('study-prev');if(e.code==='Space'){e.preventDefault();action('next-level')}}if(tab==='full'&&e.code==='Space'){e.preventDefault();action('full-toggle',String(fullIndex))}});
-render();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&readerVisible){readerVisible=false;render();return}if(e.key==='Escape'&&modal){modal='';renderModal();return}if(modal||readerVisible||['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;if(e.code==='Space'&&e.target.closest?.('.opening-flashcard'))return;if(tab==='study'){if(e.key==='ArrowRight')action('study-next');if(e.key==='ArrowLeft')action('study-prev');if(e.code==='Space'){e.preventDefault();action('next-level')}}if(tab==='full'&&e.code==='Space'){e.preventDefault();action('full-toggle',String(fullIndex))}});
+render();checkReminder();
 </script>
 <script>
 // PWA layer: this runs only on HTTPS or localhost. All collection data stays local.
